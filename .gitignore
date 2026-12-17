@@ -1,0 +1,6 @@
+.axet-code/
+.graphify/
+.graphifyignore
+.firebase
+
+firebase-config.js

@@ -1,0 +1,93 @@
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright');
+
+(async () => {
+  const browser = await chromium.launch({ headless: true, ...(process.env.BROWSER_PATH ? { executablePath: process.env.BROWSER_PATH } : {}) });
+  const page = await browser.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  try {
+    const siteUrl = process.env.SITE_URL || 'http://127.0.0.1:5000/?emulator=1';
+    await page.route('**/__/firebase/init.json', route => route.fulfill({ json: { apiKey: 'demo-key', projectId: 'demo-harbin-trip' } }));
+    await page.goto(siteUrl);
+    await page.waitForFunction(() => document.querySelector('#sync').textContent.includes('✓'));
+    await page.evaluate(async () => {
+      const database = await new Promise((resolve, reject) => {
+        const request = indexedDB.open('harbin-trip', 1);
+        request.onupgradeneeded = () => { request.result.createObjectStore('documents'); request.result.createObjectStore('images'); };
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+      await new Promise((resolve, reject) => {
+        const transaction = database.transaction(['documents', 'images'], 'readwrite');
+        transaction.objectStore('documents').put({ text: 'Dữ liệu cũ', visited: true }, 'notes/old-stop');
+        transaction.objectStore('documents').put({ day: 2, asset: 'legacy-image', note: 'Ảnh cũ', at: 1 }, 'outfits/old-outfit');
+        transaction.objectStore('images').put(new Blob([Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/lS8AAAAASUVORK5CYII='), char => char.charCodeAt(0))], { type: 'image/png' }), 'legacy-image');
+        transaction.oncomplete = resolve;
+        transaction.onerror = () => reject(transaction.error);
+      });
+      database.close();
+    });
+    page.on('dialog', dialog => dialog.accept());
+    await page.locator('#importLocal').click();
+    await page.getByText('Đã nhập 2 mục · bỏ qua 0 mục').waitFor();
+    const otherContext = await browser.newContext();
+    const otherPage = await otherContext.newPage();
+    await otherPage.route('**/__/firebase/init.json', route => route.fulfill({ json: { apiKey: 'demo-key', projectId: 'demo-harbin-trip' } }));
+    await otherPage.goto(siteUrl);
+    await otherPage.waitForFunction(() => document.querySelector('#sync').textContent.includes('✓'));
+    assert.equal(await page.locator('.day').count(), 6);
+    await page.locator('#startSel').selectOption('2027-01-15');
+    await page.locator('[data-v="d1-den"]').click();
+    await page.locator('details[data-n="d1-den"] summary').click();
+    await page.locator('textarea[data-stop="d1-den"]').fill('Kỷ niệm chuyến đi');
+    await page.waitForTimeout(1200);
+    await otherPage.waitForFunction(() => document.querySelector('#startSel').value === '2027-01-15');
+    await otherPage.waitForFunction(() => document.querySelector('[data-v="d1-den"]').textContent.includes('Đã đến'));
+    await otherPage.waitForFunction(() => document.querySelector('textarea[data-stop="d1-den"]').value === 'Kỷ niệm chuyến đi');
+    await page.locator('a[href="#chuan-bi"]').click();
+    await page.locator('input[data-ck="todo-0"]').check();
+    await page.locator('a[href="#chi-phi"]').click();
+    await page.locator('#exItem').fill('Kem');
+    await page.locator('#exAmt').fill('20');
+    await page.locator('#exSubmit').click();
+    await page.locator('#exList').getByText('Kem').waitFor();
+    await page.locator('a[href="#trang-phuc"]').click();
+    await page.locator('#oAddTop').click();
+    await page.locator('#oUrl').fill('https://example.com/outfit');
+    await page.locator('#oNote').fill('Áo ấm');
+    await page.locator('#oSave').click();
+    await page.getByText('Áo ấm', { exact: true }).waitFor();
+    await page.getByText('Ảnh cũ', { exact: true }).waitFor();
+    await page.locator('#oAddTop').click();
+    await page.locator('#oFile').setInputFiles({ name: 'outfit.png', mimeType: 'image/png', buffer: Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/lS8AAAAASUVORK5CYII=', 'base64') });
+    await page.locator('#oSave').click();
+    await page.locator('.oc img').waitFor();
+    await page.reload();
+    await page.waitForFunction(() => document.querySelector('#sync').textContent.includes('✓'));
+    assert.equal(await page.locator('.oc img').count(), 2);
+    assert.equal(await page.locator('.oc img').first().evaluate(image => image.src.startsWith('data:image/')), true);
+    await otherPage.locator('a[href="#trang-phuc"]').click();
+    await otherPage.locator('.oc img').first().waitFor();
+    assert.equal(await otherPage.locator('.oc img').count(), 2);
+    assert.equal(await otherPage.locator('.oc img').first().evaluate(image => image.src.startsWith('data:image/')), true);
+    assert.equal(await page.getByText('Áo ấm', { exact: true }).count(), 1);
+    await page.locator('a[href="#chi-phi"]').click();
+    assert.equal(await page.locator('#exList').getByText('Kem').count(), 1);
+    await page.locator('a[href="#chuan-bi"]').click();
+    assert.equal(await page.locator('input[data-ck="todo-0"]').isChecked(), true);
+    await page.locator('a[href="#lich-trinh"]').first().click();
+    assert.equal(await page.locator('#startSel').inputValue(), '2027-01-15');
+    assert.match(await page.locator('[data-v="d1-den"]').textContent(), /Đã đến/);
+    assert.equal(await page.locator('textarea[data-stop="d1-den"]').inputValue(), 'Kỷ niệm chuyến đi');
+    await page.locator('a[href="#ban-do"]').click();
+    await page.locator('[data-p="d1-den"]').click();
+    assert.match(await page.locator('#mDetail').textContent(), /sân bay/i);
+    await page.locator('a[href="#cam-nang"]').click();
+    assert.ok(await page.locator('#phrases tr').count() > 0);
+    assert.deepEqual(errors, []);
+    console.log('Browser smoke test passed.');
+  } finally {
+    await browser.close();
+  }
+})().catch(error => { console.error(error); process.exitCode = 1; });

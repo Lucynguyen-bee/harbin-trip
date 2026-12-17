@@ -1,0 +1,36 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isText(value, maxLength) {
+      return value is string && value.size() <= maxLength;
+    }
+    function optionalText(data, field, maxLength) {
+      return !(field in data) || isText(data[field], maxLength);
+    }
+    function optionalNumber(data, field) {
+      return !(field in data) || data[field] is number;
+    }
+    function valid(collectionName, data) {
+      return (collectionName == 'notes' && data.keys().hasOnly(['visited', 'text', 'at'])
+          && (!('visited' in data) || data.visited is bool) && optionalText(data, 'text', 20000) && optionalNumber(data, 'at'))
+        || (collectionName == 'checks' && data.keys().hasOnly(['done', 'hidden'])
+          && (!('done' in data) || data.done is bool) && (!('hidden' in data) || data.hidden is bool))
+        || (collectionName == 'items' && data.keys().hasOnly(['cat', 'text', 'at'])
+          && optionalText(data, 'cat', 100) && optionalText(data, 'text', 2000) && optionalNumber(data, 'at'))
+        || (collectionName == 'outfits' && data.keys().hasOnly(['day', 'asset', 'note', 'url', 'at'])
+          && optionalNumber(data, 'day') && optionalText(data, 'asset', 100) && optionalText(data, 'note', 5000)
+          && optionalText(data, 'url', 2048) && optionalNumber(data, 'at'))
+        || (collectionName == 'exps' && data.keys().hasOnly(['item', 'amt', 'cur', 'day', 'cat', 'pay', 'at'])
+          && optionalText(data, 'item', 2000) && optionalNumber(data, 'amt') && optionalText(data, 'cur', 10)
+          && optionalNumber(data, 'day') && optionalText(data, 'cat', 100) && optionalText(data, 'pay', 100) && optionalNumber(data, 'at'))
+        || (collectionName == 'settings' && data.keys().hasOnly(['start', 'rate'])
+          && optionalText(data, 'start', 10) && optionalNumber(data, 'rate'))
+        || (collectionName == 'images' && data.keys().hasOnly(['data']) && data.keys().hasAll(['data'])
+          && isText(data.data, 800000));
+    }
+    match /trips/shared/{collectionName}/{documentId} {
+      allow read, delete: if collectionName in ['notes', 'checks', 'items', 'outfits', 'exps', 'settings', 'images'];
+      allow create, update: if valid(collectionName, request.resource.data);
+    }
+  }
+}
