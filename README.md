@@ -14,11 +14,9 @@ python -m http.server 8000
 
 Mở `http://localhost:8000`. Bản đồ đọc `maptiles/` bằng `fetch`, nên không mở trang trực tiếp bằng `file://`. Leaflet và font tải từ CDN và cần kết nối mạng.
 
-Ngày khởi hành, outfit (kể cả ảnh), checklist, chi phí, điểm đã đến và cảm nghĩ lưu trong Cloud Firestore và đồng bộ giữa mọi thiết bị. Không cần tài khoản. Ảnh được thu nhỏ và lưu trong Firestore (tối đa 800.000 ký tự dữ liệu ảnh mỗi ảnh); việc đọc/ghi và lưu ảnh có thể phát sinh chi phí Firebase. Khi không kết nối được Firestore, trang ở chế độ chỉ xem.
+Ngày khởi hành cố định là 08/01/2027 và giá tour là 30.900.000 đ/người. Outfit (kể cả ảnh), checklist, chi phí, điểm đã đến và cảm nghĩ lưu trong Cloud Firestore và đồng bộ giữa mọi thiết bị. Không cần tài khoản. Ảnh được thu nhỏ và lưu trong Firestore (tối đa 800.000 ký tự dữ liệu ảnh mỗi ảnh); việc đọc/ghi và lưu ảnh có thể phát sinh chi phí Firebase. Khi không kết nối được Firestore, trang ở chế độ chỉ xem.
 
 **Dữ liệu hoàn toàn công khai:** bất kỳ ai cũng có thể đọc, sửa hoặc xoá dữ liệu chung trực tiếp qua Firestore, kể cả ngoài website, và có thể tạo chi phí hoặc làm mất dữ liệu. Không lưu thông tin riêng tư, hộ chiếu hoặc dữ liệu nhạy cảm. Thiết lập ngân sách/cảnh báo và cân nhắc bảo vệ bổ sung nếu xuất bản công khai.
-
-Dữ liệu IndexedDB từ bản cũ vẫn ở trình duyệt cũ. Trên thiết bị đó, sau khi kết nối Firestore, bấm **Nhập dữ liệu cũ** và xác nhận. Mục đã tồn tại trên Firestore sẽ được bỏ qua, không ghi đè; ảnh cục bộ được nhập cùng outfit. Chỉ cần nhập một lần cho mỗi trình duyệt cũ; dữ liệu cục bộ không bị xoá.
 
 ## Triển khai Firebase Hosting
 
@@ -27,7 +25,7 @@ Dữ liệu IndexedDB từ bản cũ vẫn ở trình duyệt cũ. Trên thiết
 3. Tạo service account cho triển khai, cấp quyền Firebase Hosting Admin, Cloud Datastore Owner (để cập nhật Firestore rules) và Service Account User; lưu toàn bộ JSON key vào repository secret `FIREBASE_SERVICE_ACCOUNT`. Không commit key vào repository.
 4. Commit và push thay đổi lên `main`. Workflow `.github/workflows/firebase-hosting.yml` kiểm tra cú pháp, triển khai Firestore rules rồi triển khai Hosting live. Có thể chạy thủ công từ tab Actions. Rules cho phép mọi người đọc và chỉnh sửa dữ liệu chung; triển khai rules có thể thay thế rules đang có của database, vì vậy chỉ dùng database dành cho ứng dụng này.
 
-Để phát triển cục bộ bằng `python -m http.server`, dùng `firebase-config.js` với cấu hình web app Firebase (xem `firebase-config.example.js`); Firebase Hosting ưu tiên cấu hình từ endpoint dành riêng. Cẩn thận: chạy cục bộ mặc định kết nối database thật. Dữ liệu trình duyệt cũ thuộc từng origin (gồm hostname và port): nhập trên cùng địa chỉ đã dùng trước đây; IndexedDB trên `localhost` không tự chuyển sang domain Firebase mới.
+Để phát triển cục bộ bằng `python -m http.server`, dùng `firebase-config.js` với cấu hình web app Firebase (xem `firebase-config.example.js`); Firebase Hosting ưu tiên cấu hình từ endpoint dành riêng. Cẩn thận: chạy cục bộ mặc định kết nối database thật.
 
 ## Kiểm thử
 
@@ -37,7 +35,7 @@ Smoke test `tests/smoke.cjs` cần Node.js, Playwright, Chromium, Java và Fireb
 npx --yes firebase-tools@14 emulators:exec --only firestore,hosting --project demo-harbin-trip "node tests/smoke.cjs"
 ```
 
-Hai browser context độc lập kiểm tra đồng bộ, ảnh và nhập dữ liệu cũ. Test dùng Firestore emulator tại cổng 8080; `?emulator=1` chỉ có hiệu lực trên `localhost` hoặc `127.0.0.1`. Có thể đặt `SITE_URL` hoặc `BROWSER_PATH`.
+Hai browser context độc lập kiểm tra đồng bộ, ảnh, ngày khởi hành và giá tour cố định. Test dùng Firestore emulator tại cổng 8080; `?emulator=1` chỉ có hiệu lực trên `localhost` hoặc `127.0.0.1`. Có thể đặt `SITE_URL` hoặc `BROWSER_PATH`.
 
 ## Nguồn
 

@@ -129,13 +129,14 @@ const HOTELS=[["Đêm 1, 4, 5 · Cáp Nhĩ Tân","Taiping Lake Hot Spring Hotel 
 const FLIGHTS=[[0,"3U3906","Hà Nội → Thành Đô","09:00","12:10"],[0,"3U6805","Thành Đô → Cáp Nhĩ Tân","14:25","18:15"],[5,"3U6810","Cáp Nhĩ Tân → Thành Đô","07:10","11:40"],[5,"3U3905","Thành Đô → Hà Nội","20:40","22:00"]];
 
 /* ---------------- TRẠNG THÁI ---------------- */
-const S={start:"2027-01-08",rate:3900,notes:{},outfits:{},exps:{},checks:{},items:{}};
+const START="2027-01-08";
+const S={rate:3900,notes:{},outfits:{},exps:{},checks:{},items:{}};
 let db=null,assets=null,localStore=null,canEdit=false,ready=false;
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const WD=["Chủ nhật","Thứ Hai","Thứ Ba","Thứ Tư","Thứ Năm","Thứ Sáu","Thứ Bảy"];
 const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
-const dayDate=i=>{const d=pd(S.start);d.setDate(d.getDate()+i);return d};
+const dayDate=i=>{const d=pd(START);d.setDate(d.getDate()+i);return d};
 const dd=d=>String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0");
 const fmtV=n=>Math.round(n).toLocaleString("vi-VN")+" đ";
 const fmtC=n=>"¥"+(Math.round(n*10)/10).toLocaleString("vi-VN");
@@ -143,7 +144,7 @@ const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const blob=id=>localStore?.imageUrl(id)||"";
 const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
 let tt;function toast(m){const t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,3200)}
-function todayIdx(){const t=new Date();t.setHours(0,0,0,0);return Math.round((t-pd(S.start))/864e5)}
+function todayIdx(){const t=new Date();t.setHours(0,0,0,0);return Math.round((t-pd(START))/864e5)}
 
 /* ---------------- HERO / ĐẾM NGƯỢC ---------------- */
 function renderHero(){
@@ -152,11 +153,7 @@ function renderHero(){
   if(i<0){N.textContent=-i;L.innerHTML=`<b>ngày nữa là lên đường</b>${WD[s.getDay()]} ${range}`}
   else if(i<=5){N.textContent="N"+(i+1);L.innerHTML=`<b>Hôm nay: ${esc(DAYS[i].title)}</b>${range}`}
   else{N.textContent="✓";L.innerHTML=`<b>Chuyến đi đã kết thúc</b>${range} · đến lúc dựng vlog`}
-  $("startSel").value=S.start;
-  if(![...$("startSel").options].some(o=>o.value===S.start)){const o=new Option(`${dd(s)}/${s.getFullYear()}`,S.start);$("startSel").add(o);$("startSel").value=S.start}
-  $("startSel").disabled=!canEdit;
   const dl=new Date(s);dl.setDate(dl.getDate()-20);
-  $("startNote").textContent=`Giá tour 32.900.000 đ/người`;
   PACK[0].due=`Hạn khoảng ${dd(dl)}/${dl.getFullYear()} (trước 20 ngày)`;
 }
 
@@ -507,7 +504,6 @@ document.addEventListener("change",async e=>{
   const t=e.target;
   if(t.dataset.ck&&canEdit&&db){const id=t.dataset.ck;try{await db.doc("checks/"+id).set({done:t.checked})}catch(err){toast("Không lưu được.");t.checked=!t.checked}}
   if(t.dataset.mv&&db){const id=t.dataset.mv,o=S.outfits[id];if(o)try{await db.doc("outfits/"+id).set({day:Number(t.value)});toast("Đã chuyển sang "+DAYLBL(Number(t.value)))}catch(err){toast("Không lưu được.")}}
-  if(t.id==="startSel"&&canEdit){S.start=t.value;refreshDates();saveSettings({start:S.start})}
 });
 document.addEventListener("submit",async e=>{
   const f=e.target.closest(".ckadd");if(!f)return;e.preventDefault();
@@ -561,7 +557,7 @@ refreshDates();route();
   sync.textContent="Đang kết nối Firestore…";
   let pending=7,failed=false;
   const timer=setTimeout(()=>{if(pending>0)sync.textContent="Chưa kết nối được Firestore · chỉ xem"},10000);
-  const done=()=>{if(--pending===0&&!failed){clearTimeout(timer);ready=true;canEdit=true;sync.textContent="Đã kết nối Firestore ✓";$("importLocal").hidden=false;refreshDates()}};
+  const done=()=>{if(--pending===0&&!failed){clearTimeout(timer);ready=true;canEdit=true;sync.textContent="Đã kết nối Firestore ✓";refreshDates()}};
   const onError=e=>{failed=true;clearTimeout(timer);err(e)};
   localStore=tripStorage.open(onError);db=localStore.db;assets=localStore.assets;
   let firstImages=true;
@@ -576,13 +572,7 @@ refreshDates();route();
   coll("items","items",renderCheck);
   let firstS=true;
   db.doc("settings/main").onSnapshot(sn=>{
-    if(sn.exists){const d=sn.data();const ch=(d.start&&d.start!==S.start)||(d.rate&&d.rate!==S.rate);if(d.start)S.start=d.start;if(d.rate)S.rate=d.rate;if(ch)refreshDates()}
+    if(sn.exists){const d=sn.data();if(d.rate&&d.rate!==S.rate){S.rate=d.rate;refreshDates()}}
     if(firstS&&!sn.metadata.fromCache){firstS=false;done()}},onError);
-  $("importLocal").onclick=async()=>{
-    if(!confirm("Nhập dữ liệu từ trình duyệt này vào chuyến đi chung? Dữ liệu đã có trên Firestore sẽ không bị ghi đè."))return;
-    $("importLocal").disabled=true;
-    try{const result=await tripStorage.importLocal();toast(`Đã nhập ${result.imported} mục · bỏ qua ${result.skipped} mục`)}catch(e){toast("Không nhập được dữ liệu. Dữ liệu cũ vẫn được giữ lại.");console.error(e)}
-    $("importLocal").disabled=false;
-  };
 })();
 }

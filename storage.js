@@ -1,5 +1,5 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
-import { getFirestore, connectFirestoreEmulator, collection, doc, setDoc, deleteDoc, onSnapshot, runTransaction, writeBatch } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+import { getFirestore, connectFirestoreEmulator, collection, doc, setDoc, deleteDoc, onSnapshot, writeBatch } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
 
 const tripStorage = (() => {
   let firestore;
@@ -103,51 +103,7 @@ const tripStorage = (() => {
     };
   }
 
-  async function importLocal() {
-    const database = await new Promise((resolve, reject) => {
-      const request = indexedDB.open("harbin-trip", 1);
-      request.onupgradeneeded = () => {
-        if (!request.result.objectStoreNames.contains("documents")) request.result.createObjectStore("documents");
-        if (!request.result.objectStoreNames.contains("images")) request.result.createObjectStore("images");
-      };
-      request.onsuccess = () => resolve(request.result);
-      request.onerror = () => reject(request.error);
-    });
-    const read = name => new Promise((resolve, reject) => {
-      const transaction = database.transaction(name, "readonly");
-      const store = transaction.objectStore(name);
-      const keys = store.getAllKeys(), values = store.getAll();
-      transaction.oncomplete = () => resolve(new Map(keys.result.map((key, index) => [key, values.result[index]])));
-      transaction.onerror = () => reject(transaction.error);
-    });
-    try {
-      const [documents, localImages] = await Promise.all([read("documents"), read("images")]);
-      let imported = 0, skipped = 0;
-      for (const [path, value] of documents) {
-        if (!/^(notes|outfits|exps|checks|items|settings)\/[^/]+$/.test(path)) continue;
-        const reference = document(path);
-        let picture, importedValue = value;
-        if (path.startsWith("outfits/") && value.asset) {
-          const image = localImages.get(value.asset);
-          if (!image) { skipped++; continue; }
-          const newImageId = crypto.randomUUID();
-          picture = { reference: document(`images/${newImageId}`), data: await imageData(image) };
-          importedValue = { ...value, asset: newImageId };
-        }
-        const created = await runTransaction(firestore, async transaction => {
-          const existing = await transaction.get(reference);
-          if (existing.exists()) return false;
-          if (picture) transaction.set(picture.reference, { data: picture.data });
-          transaction.set(reference, importedValue);
-          return true;
-        });
-        if (created) imported++; else skipped++;
-      }
-      return { imported, skipped };
-    } finally { database.close(); }
-  }
-
-  return { initialize, open, importLocal };
+  return { initialize, open };
 })();
 
 window.tripStorage = tripStorage;
