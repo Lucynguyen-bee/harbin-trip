@@ -209,6 +209,15 @@
 </div>
 <div class="ov lb" id="lb" hidden><figure style="margin:0;display:grid;gap:10px;justify-items:center"><img id="lbImg" alt=""><figcaption id="lbCap" style="color:#d6e4f2;font-size:13.5px;text-align:center;max-width:90vw"></figcaption></figure></div>
 <div class="toast" id="toast" hidden></div>
+<a class="ask-gpt" id="askGpt" href="https://chatgpt.com/" target="_blank" rel="noopener" aria-label="Hỏi ChatGPT về chuyến đi">💬 Hỏi ChatGPT</a>
+<script>
+(function(){
+  var a=document.getElementById("askGpt");
+  var u=new URL("llm.txt",location.href).href;
+  var p="Hãy đọc tài liệu lịch trình chuyến đi Cáp Nhĩ Tân tại "+u+" rồi dùng làm ngữ cảnh để trả lời các câu hỏi của tôi về chuyến đi. Bắt đầu bằng việc tóm tắt ngắn lịch trình và hỏi tôi cần giúp gì.";
+  a.href="https://chatgpt.com/?q="+encodeURIComponent(p);
+})();
+</script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="firebase-config.js"></script>
