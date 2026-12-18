@@ -12,6 +12,14 @@
       "firebase-config.example.js",
       "package*.json",
       "tests/**"
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          { "key": "Cache-Control", "value": "no-cache" }
+        ]
+      }
     ]
   },
   "firestore": {

@@ -25,6 +25,8 @@ Ngày khởi hành cố định là 08/01/2027 và giá tour là 30.900.000 đ/n
 3. Tạo service account cho triển khai, cấp quyền Firebase Hosting Admin, Cloud Datastore Owner (để cập nhật Firestore rules) và Service Account User; lưu toàn bộ JSON key vào repository secret `FIREBASE_SERVICE_ACCOUNT`. Không commit key vào repository.
 4. Commit và push thay đổi lên `main`. Workflow `.github/workflows/firebase-hosting.yml` kiểm tra cú pháp, triển khai Firestore rules rồi triển khai Hosting live. Có thể chạy thủ công từ tab Actions. Rules cho phép mọi người đọc và chỉnh sửa dữ liệu chung; triển khai rules có thể thay thế rules đang có của database, vì vậy chỉ dùng database dành cho ứng dụng này.
 
+Hosting đặt `Cache-Control: no-cache` để trình duyệt kiểm tra phiên bản mới khi tải lại trang, nhưng vẫn dùng lại nội dung không thay đổi từ cache. Những bản đã được lưu theo chính sách cũ có thể cần chờ hết hạn cache hoặc tải lại mạnh một lần.
+
 Để phát triển cục bộ bằng `python -m http.server`, dùng `firebase-config.js` với cấu hình web app Firebase (xem `firebase-config.example.js`); Firebase Hosting ưu tiên cấu hình từ endpoint dành riêng. Cẩn thận: chạy cục bộ mặc định kết nối database thật.
 
 ## Kiểm thử
