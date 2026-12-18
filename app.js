@@ -170,7 +170,7 @@ function weatherCard(i){
     return `<div class="wxrow-day"><span>${esc(WEATHER_PLACES[place].name)}</span>${text}</div>`;
   }).join("");
   const failed=WEATHER_DAYS[i].some(place=>weather.status(place,date).state==="error");
-  return `<div class="wx-title">Dự báo cao nhất / thấp nhất · <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo ↗</a></div>${rows}${failed?'<button type="button" class="wx-retry" data-wx-retry>Thử lại</button>':""}`;
+  return `${rows}${failed?'<button type="button" class="wx-retry" data-wx-retry>Thử lại</button>':""}<div class="wx-source"><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo ↗</a></div>`;
 }
 function patchWeather(){
   document.querySelectorAll("[data-weather-day]").forEach(el=>el.innerHTML=weatherCard(Number(el.dataset.weatherDay)));
@@ -184,7 +184,7 @@ function renderDays(){
   weather.ensure(weatherDates());
   $("dayNav").innerHTML=DAYS.map((d,i)=>`<button data-go="${i}" class="${i===ti?"today":""}">${WD[dayDate(i).getDay()]} ${dd(dayDate(i))}<b>Ngày ${d.n}</b></button>`).join("");
   $("days").innerHTML=DAYS.map((d,i)=>{
-    const dt=dayDate(i);
+    const dt=dayDate(i),w=d.wx;
     return `<article class="day" id="day-${i}">
     <div class="dhead">
       <div class="dimg">${d.img?`<img src="img/${d.img}.jpg" alt="${esc(d.title)}" loading="lazy" data-lb="img/${d.img}.jpg" ${CR[d.img]?`data-cr="${d.img}"`:""}>`:`<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a2e"/><stop offset="1" stop-color="#e2412b"/></linearGradient></defs><rect width="400" height="260" fill="url(#sky)"/><path d="M40 190 Q200 40 360 150" stroke="#fff" stroke-width="2" stroke-dasharray="6 8" fill="none" opacity=".7"/><g transform="translate(300,104) rotate(28)" fill="#fff"><path d="M-22 0 L22 0 L28 -3 L22 -6 L-22 -6 Z"/><path d="M-2 -6 L8 -22 L14 -22 L8 -6Z"/><path d="M-2 0 L8 14 L14 14 L8 0Z"/></g><circle cx="40" cy="190" r="6" fill="#fff"/><circle cx="360" cy="150" r="6" fill="#fff"/></svg>`}
@@ -193,7 +193,8 @@ function renderDays(){
         <div class="date">${esc(d.route)}</div>
         <h2>${esc(d.title)}</h2>
         <div class="meta"><div><span>Quãng đường</span>${esc(d.dist)}</div><div><span>Phương tiện</span>${esc(d.veh)}</div><div><span>Bữa ăn</span>${esc(d.meals)}</div><div><span>Nghỉ đêm</span>${esc(d.stay)}</div></div>
-        <div class="wx" data-weather-day="${i}" aria-live="polite">${weatherCard(i)}</div>
+        <div class="wx"><b>${w.hi}° / ${w.lo}°</b><p>${esc(w.where)}, trung bình tháng 1${w.where2?` · ${esc(w.where2)} ${w.hi2}° / ${w.lo2}°`:""}</p></div>
+        <div class="wx-forecast" data-weather-day="${i}" aria-live="polite">${weatherCard(i)}</div>
       </div>
     </div>
     <div class="dbody">

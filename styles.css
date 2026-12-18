@@ -70,9 +70,12 @@ input,select,textarea{font-size:16px;background:var(--card);border:1.5px solid v
 .dinfo h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin:6px 0 14px;letter-spacing:-.01em}
 .meta{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:14.5px}
 .meta div span{display:block;color:var(--mut);font-size:12.5px}
-.wx{margin-top:16px;background:var(--ice2);border-radius:14px;padding:12px 14px}
-.wx-title{font-size:12px;color:var(--mut);margin-bottom:8px}
-.wx-title a{color:var(--ice)}
+.wx{margin-top:16px;display:flex;align-items:center;gap:12px;background:var(--ice2);border-radius:14px;padding:10px 14px}
+.wx b{font-size:22px;color:var(--ice);white-space:nowrap}
+.wx p{margin:0;font-size:13.5px;color:var(--mut)}
+.wx-forecast{margin-top:8px;background:var(--ice2);border-radius:14px;padding:10px 14px}
+.wx-source{margin-top:6px;font-size:12px}
+.wx-source a{color:var(--ice)}
 .wxrow-day{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px;padding:3px 0}
 .wxrow-day span:last-child:not(:first-child){color:var(--mut);font-size:12.5px;text-align:right}
 .wxrow-day b{font-size:17px;color:var(--ice);white-space:nowrap}
