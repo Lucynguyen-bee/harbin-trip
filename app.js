@@ -58,7 +58,45 @@ const DAYS=[
 ];
 const CR={"wm-sophia-00": {"t": "201907 Saint Sophia Cathedral, Harbin under renovation", "a": "Jonashtand", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:201907_Saint_Sophia_Cathedral,_Harbin_under_renovation.jpg"}, "wm-sophia-07": {"t": "Saint Sophia Cathedral, Harbin 6", "a": "闫恩铭 / Enming Yan", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Saint_Sophia_Cathedral,_Harbin_6.jpg"}, "wm-sophia-11": {"t": "Harbin Saint Sophia Cathedral 2017 summer", "a": "Amarespeco", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Harbin_Saint_Sophia_Cathedral_2017_summer.jpg"}, "wm-trungson-00": {"t": "Zhongyang Street, Central Street, Harbin 06.01.2026", "a": "SmallSonMarex", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Zhongyang_Street,_Central_Street,_Harbin_06.01.2026.jpg"}, "wm-trungson-07": {"t": "Central Street (Zhongyang Dajie), Harbin 15 Road sign", "a": "闫恩铭 / Enming Yan", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Central_Street_(Zhongyang_Dajie),_Harbin_15_Road_sign.jpg"}, "wm-trungson-11": {"t": "Central Street (Zhongyang Dajie), Harbin 12 Ice (snow) sculpture", "a": "闫恩铭 / Enming Yan", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Central_Street_(Zhongyang_Dajie),_Harbin_12_Ice_(snow)_sculpture.jpg"}, "wm-trungson-08": {"t": "Central Street (Zhongyang Dajie), Harbin 13 Ice (snow) sculpture", "a": "闫恩铭 / Enming Yan", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Central_Street_(Zhongyang_Dajie),_Harbin_13_Ice_(snow)_sculpture.jpg"}, "wm-bangtuyet-09": {"t": "Harbin Grand Icy World 2014-02 10", "a": "Tomskyhaha", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Icy_World_2014-02_10.jpg"}, "wm-bangtuyet-15": {"t": "Harbin Grand Icy World 2014-02 16", "a": "Tomskyhaha", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Icy_World_2014-02_16.jpg"}, "wm-bangtuyet-10": {"t": "Harbin Grand Icy World 2014-02 11", "a": "Tomskyhaha", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Icy_World_2014-02_11.jpg"}, "wm-bangtuyet-19": {"t": "Harbin Grand Icy World 2014-02 20", "a": "Tomskyhaha", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Icy_World_2014-02_20.jpg"}, "wm-langtuyet-13": {"t": "Xuexiang 3", "a": "EditQ", "l": "CC0", "p": "https://commons.wikimedia.org/wiki/File:Xuexiang_3.jpg"}, "wm-langtuyet-06": {"t": "Xuexiang 14", "a": "EditQ", "l": "CC0", "p": "https://commons.wikimedia.org/wiki/File:Xuexiang_14.jpg"}, "wm-langtuyet-11": {"t": "Xuexiang 19", "a": "EditQ", "l": "CC0", "p": "https://commons.wikimedia.org/wiki/File:Xuexiang_19.jpg"}, "wm-langtuyet-12": {"t": "Xuexiang 2", "a": "EditQ", "l": "CC0", "p": "https://commons.wikimedia.org/wiki/File:Xuexiang_2.jpg"}, "wm-langtuyet-05": {"t": "Xuexiang 13", "a": "EditQ", "l": "CC0", "p": "https://commons.wikimedia.org/wiki/File:Xuexiang_13.jpg"}, "wm-yabuli-00": {"t": "Yabuli Ski Resort", "a": "Cameraton Cleric", "l": "CC BY-SA 3.0", "p": "https://commons.wikimedia.org/wiki/File:Yabuli_Ski_Resort.jpg"}, "wm-yabuli-05": {"t": "亚布力风光 - panoramio - 江上清风1961 (6)", "a": "江上清风1961", "l": "CC BY 3.0", "p": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E5%B8%83%E5%8A%9B%E9%A3%8E%E5%85%89_-_panoramio_-_%E6%B1%9F%E4%B8%8A%E6%B8%85%E9%A3%8E1961_(6).jpg"}, "wm-yabuli-11": {"t": "亚布力风光 - panoramio - 江上清风1961 (16)", "a": "江上清风1961", "l": "CC BY 3.0", "p": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E5%B8%83%E5%8A%9B%E9%A3%8E%E5%85%89_-_panoramio_-_%E6%B1%9F%E4%B8%8A%E6%B8%85%E9%A3%8E1961_(16).jpg"}, "wm-daowai-01": {"t": "Chinese Baroque Street Harbin", "a": "Mmuayy13", "l": "CC BY 4.0", "p": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_Street_Harbin.jpg"}, "wm-opera-06": {"t": "Harbin Grand Theatre 8", "a": "EditQ", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Theatre_8.jpg"}, "wm-opera-01": {"t": "Harbin Grand Theatre 2", "a": "EditQ", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Theatre_2.jpg"}, "wm-opera-05": {"t": "Harbin Grand Theatre 7", "a": "EditQ", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Theatre_7.jpg"}, "wm-bridge-05": {"t": "Songhua River Railway Bridge 1", "a": "EditQ", "l": "CC BY-SA 4.0", "p": "https://commons.wikimedia.org/wiki/File:Songhua_River_Railway_Bridge_1.jpg"}, "wm-bridge-07": {"t": "滨洲线松花江铁路桥 20120704", "a": "xue siyang (df45086)", "l": "CC BY-SA 3.0", "p": "https://commons.wikimedia.org/wiki/File:%E6%BB%A8%E6%B4%B2%E7%BA%BF%E6%9D%BE%E8%8A%B1%E6%B1%9F%E9%93%81%E8%B7%AF%E6%A1%A5_20120704.jpg"}, "wm-river-00": {"t": "Frozen Songhua River", "a": "ChiralJon", "l": "CC BY 2.0", "p": "https://commons.wikimedia.org/wiki/File:Frozen_Songhua_River.jpg"}};
 const MAPQ={"d1-den":"Harbin Taiping International Airport","d2-yab":"Yabuli Ski Resort","d3-lang":"China Snow Town Xuexiang","d4-pho":"中央大街步行街 哈尔滨","d4-stalin":"Flood Control Monument Harbin","d4-choco":"中央大街步行街 哈尔滨","d4-nhahat":"Harbin Opera House","d4-bang":"哈尔滨冰雪大世界","d5-volga":"Volga Manor Harbin","d5-push":"Volga Manor Harbin","d5-cau":"中东铁路桥 哈尔滨","d5-sophia":"Saint Sophia Cathedral Harbin","d5-daowai":"中华巴洛克 老道外 哈尔滨","d5-lau":"Shangri-La Harbin","d2-ski":"Yabuli Ski Resort","d2-ngua":"Yabuli Ski Resort","d3-nuoc":"China Snow Town Xuexiang"};
-const gmap=id=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(MAPQ[id]);
+Object.assign(MAPQ,{"d1-tap":"3 Hai Bà Trưng, Cửa Nam, Hà Nội, Vietnam","d3-hl":"Yaxue Snow Corridor Heilongjiang China","d3-datu":"Datudingzi Mountain Heilongjiang China","d6-ctu":"Chengdu airport China","d6-han":"Noi Bai International Airport Hanoi"});
+const mapUrl=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const gmap=id=>mapUrl(MAPQ[id]);
+const PLACE_LINKS=[
+  ["Số 3 Hai Bà Trưng, phường Cửa Nam","3 Hai Bà Trưng, Cửa Nam, Hà Nội, Vietnam"],
+  ["Taiping Lake Hot Spring Hotel","Taiping Lake Hot Spring Hotel Harbin"],
+  ["Yabuli Cloud Pine Resort","Yabuli Cloud Pine Resort Heilongjiang"],
+  ["Xuexiang Linjia Meiyuan","Xuexiang Linjia Meiyuan Homestay China Snow Town"],
+  ["Love Dogxiongling Inn","Love Dogxiongling Inn China Snow Town"],
+  ["Thế giới Băng Tuyết","Harbin Ice and Snow World"],
+  ["Phố Trung Ương","Zhongyang Street Harbin"],
+  ["Ga Yaxue","Yaxue Snow Corridor Heilongjiang China"],
+  ["Đại Đồ Đỉnh Tử","Datudingzi Mountain Heilongjiang China"],
+  ["Nhà hát lớn Cáp Nhĩ Tân","Harbin Opera House"],
+  ["Nhà thờ Sophia","Saint Sophia Cathedral Harbin"],
+  ["Công viên Stalin","Stalin Park Harbin"],
+  ["sông Tùng Hoa","Songhua River Harbin"],
+  ["Sân bay quốc tế Thái Bình","Harbin Taiping International Airport"],
+  ["sân bay Thái Bình","Harbin Taiping International Airport"],
+  ["sân bay Thành Đô","Chengdu airport China"],
+  ["Nội Bài","Noi Bai International Airport Hanoi"],
+  ["Hà Nội","Hanoi Vietnam"],
+  ["Thành Đô","Chengdu Sichuan China"],
+  ["Cáp Nhĩ Tân","Harbin Heilongjiang China"],
+  ["Yabuli","Yabuli Ski Resort Heilongjiang China"],
+  ["Làng Tuyết","China Snow Town Xuexiang Heilongjiang China"],
+  ["Volga Manor","Volga Manor Harbin China"]
+];
+function mapText(value){
+  const text=String(value??"");
+  const pattern=new RegExp(PLACE_LINKS.map(([name])=>name.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|"),"g");
+  let html="",last=0,match;
+  while((match=pattern.exec(text))){
+    const query=PLACE_LINKS.find(([name])=>name===match[0])[1];
+    html+=esc(text.slice(last,match.index))+`<a class="place-link" href="${esc(mapUrl(query))}" target="_blank" rel="noopener" aria-label="${esc(match[0])} · Google Maps">${esc(match[0])}</a>`;
+    last=match.index+match[0].length;
+  }
+  return html+esc(text.slice(last));
+}
 const VLOG={
 "d1-den":{a:"trans",trend:"Chuyển cảnh “30°C → −25°C”",shots:["Ở Nội Bài quay 2 giây mặc áo mỏng, đưa tay che camera hoặc vuốt sang ngang","Ở cửa sân bay Harbin lặp lại đúng động tác đó, lúc này đã mặc áo phao: ghép lại thành một cú chuyển cảnh liền mạch","Quay cận hơi thở trắng khi vừa bước ra ngoài, đây là cảnh mở đầu vlog rất “ăn” người xem"],tip:"Giữ cùng góc máy, cùng khoảng cách ở cả hai cảnh để cú chuyển mượt."},
 "d2-yab":{a:"pov",trend:"POV cáp treo và trượt tuyết",shots:["Cáp treo: kẹp điện thoại ở ngực hoặc cầm thấp, quay toàn cảnh rừng tuyết bên dưới","Nhờ bạn quay góc thấp sát mặt tuyết khi bạn trượt qua, tuyết bắn lên khung hình","Giữ lại cảnh ngã hài hước, thường là đoạn được xem lại nhiều nhất"],tip:"Dùng dây đeo điện thoại. Rơi máy ở dốc tuyết gần như không tìm lại được."},
@@ -192,7 +230,7 @@ function renderDays(){
       <div class="dinfo">
         <div class="date">${esc(d.route)}</div>
         <h2>${esc(d.title)}</h2>
-        <div class="meta"><div><span>Quãng đường</span>${esc(d.dist)}</div><div><span>Phương tiện</span>${esc(d.veh)}</div><div><span>Bữa ăn</span>${esc(d.meals)}</div><div><span>Nghỉ đêm</span>${esc(d.stay)}</div></div>
+        <div class="meta"><div><span>Quãng đường</span>${esc(d.dist)}</div><div><span>Phương tiện</span>${esc(d.veh)}</div><div><span>Bữa ăn</span>${esc(d.meals)}</div><div><span>Nghỉ đêm</span>${mapText(d.stay)}</div></div>
         <div class="wx"><b>${w.hi}° / ${w.lo}°</b><p>${esc(w.where)}, trung bình tháng 1${w.where2?` · ${esc(w.where2)} ${w.hi2}° / ${w.lo2}°`:""}</p></div>
         <div class="wx-forecast" data-weather-day="${i}" aria-live="polite">${weatherCard(i)}</div>
       </div>
@@ -201,12 +239,13 @@ function renderDays(){
       <ol class="tl">${d.stops.map(s=>`<li class="stop" data-stop="${s.id}">
         <div class="tm">${esc(s.t)}</div>
         <div><h4>${esc(s.n)}${s.inc?`<span class="tag inc">${esc(s.inc)}</span>`:""}${s.opt?`<span class="tag">${esc(s.opt)}</span>`:""}</h4>
-        ${s.d?`<p>${esc(s.d)}</p>`:""}
+        ${s.d?`<p>${mapText(s.d)}</p>`:""}
+        ${MAPQ[s.id]&&s.id!=="d1-tap"?`<p><a class="place-link" href="${esc(gmap(s.id))}" target="_blank" rel="noopener">Địa điểm: ${esc(s.n)} ↗</a></p>`:""}
         ${s.g?`<div class="gal">${s.g.map(k=>`<img src="img/${k}.jpg" alt="${esc(s.n)}" data-lb="img/${k}.jpg" data-cr="${k}" loading="lazy">`).join("")}</div><div class="cr">Ảnh: ${[...new Set(s.g.map(k=>CR[k].a))].map(esc).join(", ")} · Wikimedia Commons</div>`:""}${s.img?`<div class="ph" data-lb="img/${s.img}.jpg"><img src="img/${s.img}.jpg" alt="${esc(s.n)}" loading="lazy"></div>`:""}
-        ${s.f?`<div class="fact"><b>Có thể bạn chưa biết</b>${esc(s.f)}</div>`:""}
+        ${s.f?`<div class="fact"><b>Có thể bạn chưa biết</b>${mapText(s.f)}</div>`:""}
         ${infoBlock(s)}
         ${vlogBlock(s)}
-        <div class="jr">${MAPQ[s.id]?`<a class="gm" href="${gmap(s.id)}" target="_blank" rel="noopener">Google Maps ↗</a>`:""}<button class="vis" data-v="${s.id}" ${canEdit?"":"disabled"}>Chưa đến</button>${noteBlock(s,"t")}</div>
+        <div class="jr"><button class="vis" data-v="${s.id}" ${canEdit?"":"disabled"}>Chưa đến</button>${noteBlock(s,"t")}</div>
         </div></li>`).join("")}</ol>
       <aside class="side">
         <h3>Hôm nay mặc gì</h3>
@@ -295,7 +334,7 @@ function selectStop(id){
   if(s.m&&s.m!==(mapMode==="w"?"r":mapMode)){mapMode=s.m;renderMap()}
   if(LM&&s.ll&&!$("v-ban-do").hidden)LM.panTo(s.ll);
   const el=$("mDetail");el.hidden=false;
-  el.innerHTML=`<h4>${esc(s.n)}</h4><p>Ngày ${s.day} · ${esc(s.t)}${MAPQ[s.id]?` · <a class="gm" href="${gmap(s.id)}" target="_blank" rel="noopener">Google Maps ↗</a>`:""}</p>${infoBlock(s)}${s.f?`<div class="fact"><b>Có thể bạn chưa biết</b>${esc(s.f)}</div>`:""}<div class="jr"><button class="vis" data-v="${s.id}" ${canEdit?"":"disabled"}></button>${noteBlock(s,"m")}</div>`;
+  el.innerHTML=`<h4>${esc(s.n)}</h4><p>Ngày ${s.day} · ${esc(s.t)}</p>${MAPQ[s.id]?`<p><a class="place-link" href="${esc(gmap(s.id))}" target="_blank" rel="noopener">Địa điểm: ${esc(s.n)} ↗</a></p>`:""}${infoBlock(s)}${s.f?`<div class="fact"><b>Có thể bạn chưa biết</b>${esc(s.f)}</div>`:""}<div class="jr"><button class="vis" data-v="${s.id}" ${canEdit?"":"disabled"}></button>${noteBlock(s,"m")}</div>`;
   el.querySelector("details").open=true;
   el.classList.toggle("visited",!!S.notes[id]?.visited);
   patchStop(id);renderMapState();
@@ -488,9 +527,9 @@ let rateT;$("rate").addEventListener("input",e=>{clearTimeout(rateT);rateT=setTi
 function renderGuide(){
   const W=[["Cáp Nhĩ Tân",-13,-24],["Yabuli",-13,-26],["Làng Tuyết",-15,-28],["Thành Đô",10,4],["Hà Nội",20,15]];
   const pos=v=>(v+32)/52*100;
-  $("wxList").innerHTML=W.map(([n,h,l])=>`<div class="wxrow" style="grid-template-columns:30% minmax(0,1fr) auto"><span>${n}</span><div class="rng"><i class="${l>0?"warm":""}" style="left:${pos(l)}%;width:${pos(h)-pos(l)}%"></i></div><b>${h}° / ${l}°</b></div>`).join("");
-  $("flights").innerHTML=FLIGHTS.map(f=>`<div class="fli"><span class="c">${f[1]}</span><span>${f[2]}<small>Ngày ${f[0]+1} · ${dd(dayDate(f[0]))}</small></span><span class="tt">${f[3]}–${f[4]}</span></div>`).join("");
-  $("hotels").innerHTML=HOTELS.map(h=>`<li>${esc(h[1])}<small>${esc(h[0])}</small></li>`).join("");
+  $("wxList").innerHTML=W.map(([n,h,l])=>`<div class="wxrow" style="grid-template-columns:30% minmax(0,1fr) auto"><span>${mapText(n)}</span><div class="rng"><i class="${l>0?"warm":""}" style="left:${pos(l)}%;width:${pos(h)-pos(l)}%"></i></div><b>${h}° / ${l}°</b></div>`).join("");
+  $("flights").innerHTML=FLIGHTS.map(f=>`<div class="fli"><span class="c">${f[1]}</span><span>${mapText(f[2])}<small>Ngày ${f[0]+1} · ${dd(dayDate(f[0]))}</small></span><span class="tt">${f[3]}–${f[4]}</span></div>`).join("");
+  $("hotels").innerHTML=HOTELS.map(h=>`<li>${mapText(h[1])}<small>${mapText(h[0])}</small></li>`).join("");
   $("phrases").innerHTML=PHR.map((p,i)=>`<tr><td>${p[0]}</td><td><div class="zh">${p[1]}</div><div class="py">${p[2]}</div></td><td><button data-cp="${i}">Sao chép</button></td></tr>`).join("");
   $("tips").innerHTML=TIPS.map(t=>`<div class="tip"><b>${t[0]}</b><p>${t[1]}</p></div>`).join("");
 }
@@ -567,6 +606,7 @@ function route(){
 addEventListener("hashchange",route);
 
 /* ---------------- KHỞI ĐỘNG ---------------- */
+document.querySelectorAll(".hero .route li").forEach(el=>el.innerHTML=mapText(el.textContent));
 refreshDates();route();
 setInterval(()=>{weather.ensure(weatherDates());patchWeather()},30*60*1000);
 {const i=todayIdx();if(i>=0&&i<=5&&!location.hash)setTimeout(()=>$("day-"+i)?.scrollIntoView(),300)}

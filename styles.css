@@ -97,6 +97,8 @@ input,select,textarea{font-size:16px;background:var(--card);border:1.5px solid v
 .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;cursor:zoom-in}
 .gal:has(img:only-child){grid-template-columns:minmax(0,320px)}
 .cr{font-size:12px;color:var(--mut);margin-top:5px}
+.place-link{color:inherit;text-decoration:underline;text-decoration-color:var(--ice);text-underline-offset:3px}
+.place-link:hover{color:var(--ice)}
 .gm{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border-radius:999px;background:#1a73e8;color:#fff;font-size:13.5px;font-weight:600;text-decoration:none}
 .vg{margin-top:10px;border:1.5px solid var(--line);border-radius:14px;background:var(--card)}
 .vg summary{cursor:pointer;list-style:none;padding:10px 14px;font-weight:700;font-size:14.5px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;min-height:44px}
