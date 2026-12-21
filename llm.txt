@@ -1,0 +1,148 @@
+# Cáp Nhĩ Tân mùa băng (Harbin Winter Trip)
+
+> Lịch trình chuyến đi Hà Nội → Thành Đô → Cáp Nhĩ Tân → Yabuli → Làng Tuyết → Volga Manor, 6 ngày 5 đêm, tour Vietravel NNHAN3803. Khởi hành Thứ Sáu 08/01/2027, giá tour 30.900.000 đ/người. Nội dung bằng tiếng Việt.
+
+Source: https://github.com/Lucynguyen-bee/harbin-trip
+
+Trang web gồm: lịch trình từng ngày, bản đồ, góc phối đồ, checklist hành lý, sổ chi tiêu, cẩm nang chống lạnh và câu tiếng Trung.
+Thời tiết Cáp Nhĩ Tân tháng 1: −13 / −24°C, ban ngày ~8h50, tắt nắng ~16:00.
+
+## Ngày 1: Hà Nội → Cáp Nhĩ Tân
+- Hành trình: Bay qua Thành Đô (~7h bay + quá cảnh), máy bay. Bữa ăn: Ăn tối.
+- Nghỉ đêm: Taiping Lake Hot Spring Hotel (5★ địa phương) hoặc tương đương.
+- Thời tiết: Cáp Nhĩ Tân −13 / −24°C.
+- Trang phục: Tối đến nơi đã −20°C. Mặc sẵn lớp giữ nhiệt bên trong, để áo phao + mũ + găng trong balo xách tay, mặc vào trước khi ra khỏi sân bay.
+- 05:00 Tập trung tại Vietravel: Số 3 Hai Bà Trưng, phường Cửa Nam. Xe đưa đoàn ra Nội Bài.
+- 09:00 Bay HAN → Thành Đô → Cáp Nhĩ Tân: 3U3906 (09:00–12:10), quá cảnh Thành Đô, nối chuyến 3U6805 (14:25–18:15). Hành lý chuyển thẳng, không cần lấy ở Thành Đô.
+- 18:20 Đến sân bay Thái Bình, Cáp Nhĩ Tân: Làm thủ tục nhập cảnh. Cáp Nhĩ Tân là thủ phủ tỉnh Hắc Long Giang. (Thú vị: từng có cộng đồng người Nga rất đông đầu thế kỷ 20, nên hay được gọi là "Moscow phương Đông".)
+- 19:30 Ăn tối, nhận phòng: Hướng dẫn viên địa phương đón đoàn đi ăn tối rồi về khách sạn nghỉ.
+
+## Ngày 2: Khu trượt tuyết Yabuli
+- Hành trình: Cáp Nhĩ Tân → Yabuli, 210 km · 3–3,5 tiếng, ô tô. Bữa ăn: Sáng, trưa, tối.
+- Nghỉ đêm: Yabuli Cloud Pine Resort hoặc tương đương.
+- Thời tiết: Yabuli −13 / −26°C.
+- Trang phục: Ngày trượt tuyết: quần chống thấm hoặc quần trượt tuyết, găng chống nước, kính chống chói. Tránh quần jeans vì ướt là lạnh buốt.
+- 07:00 Ăn sáng, trả phòng: Chuẩn bị đồ trượt tuyết trong balo đi ngày.
+- 08:00 Khởi hành đi Yabuli: Đường cao tốc xuyên rừng tuyết, khoảng 3–3,5 tiếng.
+- 12:00 Khu nghỉ dưỡng trượt tuyết quốc tế Yabuli: Ăn trưa tại nhà hàng khu thắng cảnh, sau đó tham quan, chụp ảnh. (Thú vị: từng tổ chức Đại hội Thể thao Mùa đông châu Á 1996, Universiade Mùa đông 2009, và các môn trượt tuyết núi cao của Á vận hội Mùa đông Cáp Nhĩ Tân 2025.)
+- Chiều, 2 tiếng trượt tuyết [đã gồm trong tour]: Đã gồm giày, ván và gậy trượt. Người mới nên nhờ hướng dẫn tại chỗ và chọn dốc cho người mới tập.
+- Chiều, Xe trượt tuyết ngựa kéo [tự túc 200 ¥]: Phương tiện đặc trưng của vùng Đông Bắc từ khoảng 200 năm trước.
+- Tối, Ăn tối, nghỉ đêm tại Yabuli: Ngủ ngay trong khu trượt tuyết lớn nhất vùng Cáp Nhĩ Tân.
+
+## Ngày 3: Làng Tuyết cổ tích
+- Hành trình: Yabuli → Ga Yaxue → Làng Tuyết, 90 km · 2,5–3 tiếng, ô tô. Bữa ăn: Sáng, trưa, tối.
+- Nghỉ đêm: Homestay Làng Tuyết (Xuexiang Linjia Meiyuan, Love Dogxiongling Inn hoặc tương đương).
+- Thời tiết: Làng Tuyết −15 / −28°C.
+- Trang phục: Ngày lạnh nhất chuyến. Buổi tối làng lên đèn: áo phao màu nổi (đỏ, vàng, trắng kem) lên hình rất đẹp giữa tuyết trắng và đèn lồng đỏ. Thêm miếng dán giữ nhiệt ở lưng và bàn chân.
+- 07:00 Ăn sáng giữa rừng tuyết: Trả phòng, lên đường đi Làng Tuyết.
+- Sáng, Ga Yaxue · Hành lang tuyết Họa Lang [đã gồm trong tour]: Trải nghiệm xe kéo trượt tuyết và vòng quay trượt tuyết, trị giá 380 ¥. (Thú vị: "Yaxue" ghép từ chữ đầu của Yabuli (Á) và Xuexiang (Tuyết Hương), hai đầu của cung đường tuyết này.)
+- Tuỳ chọn, Mô tô tuyết lên đỉnh Đại Đồ Đỉnh Tử [tự túc 480 ¥]: Xe kéo + mô tô trượt tuyết lên một trong những đỉnh cao nhất Hắc Long Giang, ngắm toàn cảnh rừng phủ tuyết. (Thú vị: cao khoảng 1.690 m, thường được xem là đỉnh cao nhất tỉnh Hắc Long Giang.)
+- 12:00 Ăn trưa tại nhà hàng.
+- 18:30 Làng Tuyết Hương lên đèn: Ăn tối, dạo làng dưới ánh đèn lồng và tuyết rơi, ngồi uống trà nóng ngắm tuyết. Nghỉ đêm trong homestay. (Thú vị: tuyết rơi tới 7 tháng mỗi năm, ẩm và dính nên đọng thành những "cây nấm tuyết" tròn trên mái nhà. Nổi tiếng sau khi show "Bố ơi mình đi đâu thế" bản Trung quay tại đây năm 2013.)
+- Tối, Thử "tạt nước sôi thành tuyết": Ở −25°C, ca nước sôi hất lên trời biến thành mây băng tức thì. Hất theo chiều gió, tránh xa người khác.
+
+## Ngày 4: Phố Trung Ương & Thế giới Băng Tuyết
+- Hành trình: Làng Tuyết → Cáp Nhĩ Tân, ~4–5 tiếng xe, ô tô. Bữa ăn: Sáng, trưa, tối (buffet nướng).
+- Nghỉ đêm: Taiping Lake Hot Spring Hotel hoặc tương đương.
+- Thời tiết: Cáp Nhĩ Tân −13 / −24°C.
+- Trang phục: Đi bộ cả ngày, tối đứng lâu ngoài trời ở Thế giới Băng Tuyết. Mặc dày nhất, boot đế chống trượt (đá lát và mặt băng rất trơn), mang sạc dự phòng trong túi áo trong.
+- 07:00 Ăn sáng, về Cáp Nhĩ Tân.
+- Trưa, Phố đi bộ Trung Ương: 71 toà nhà phong cách châu Âu, 13 công trình Phục hưng, Baroque, Chiết trung được bảo tồn. Thử kem que và xúc xích đỏ nóng. (Thú vị: mặt phố lát đá vuông từ năm 1924. Kem Madie'er bán ở đây từ năm 1906, người địa phương ăn kem ngay giữa trời −20°C.)
+- Trưa, Công viên Stalin & Tháp tưởng niệm lũ lụt: Dải công viên ven sông Tùng Hoa với tháp kiểu Hy Lạp – La Mã và nhiều tượng điêu khắc. (Thú vị: tháp dựng năm 1958 ghi nhớ trận lũ lớn năm 1957. Mùa đông, mặt sông đóng băng dày, người dân trượt băng và chơi xe trượt ngay trên sông.)
+- Trưa, Bảo tàng Socola thủ công Nga: Nếm thử socola làm thủ công theo công thức kiểu Nga.
+- 12:00 Ăn trưa.
+- Chiều, Nhà hát lớn Cáp Nhĩ Tân: Tham quan bên ngoài công trình kiến trúc uốn lượn như đồi tuyết. (Thú vị: do văn phòng MAD của kiến trúc sư Mã Nham Tùng thiết kế, hoàn thành năm 2015, nằm giữa vùng đất ngập nước phía bắc sông.)
+- Chiều tối, Thế giới Băng Tuyết [đã gồm vé]: Tượng băng khổng lồ phát sáng, cầu trượt băng và nhiều trò mùa đông. Đẹp nhất khi trời tối hẳn, khoảng sau 16:30. (Thú vị: lễ hội bắt đầu từ năm 1999 để đón thiên niên kỷ mới. Các khối băng được cắt từ chính mặt sông Tùng Hoa đóng băng.)
+- 20:00 Buffet thịt nướng Đông Bắc: Kết thúc ngày bằng bữa nướng nóng hổi.
+
+## Ngày 5: Volga Manor & phố cổ
+- Hành trình: Cáp Nhĩ Tân ↔ Volga Manor, ~1 tiếng mỗi chiều, ô tô. Bữa ăn: Sáng, trưa, tối (lẩu Shangri-La).
+- Nghỉ đêm: Taiping Lake Hot Spring Hotel hoặc tương đương.
+- Thời tiết: Cáp Nhĩ Tân −13 / −24°C.
+- Trang phục: Nền kiến trúc Nga: thử măng tô dạ dài, mũ lông, khăn choàng hoặc khăn họa tiết, giữ nhiệt bên trong. Tối ăn lẩu trong nhà ấm, nên chọn lớp giữa dễ cởi.
+- 07:30 Ăn sáng.
+- 08:30 Trang trại Volga Manor [đã gồm vé]: Công viên Nga thu nhỏ, điểm du lịch 5A quốc gia, cảnh quan và kiến trúc Nga. (Thú vị: nhà thờ Thánh Nicholas bằng gỗ gốc từng là biểu tượng đầu tiên của Cáp Nhĩ Tân, dựng khoảng năm 1900, bị phá năm 1966; bản phục dựng ở Volga Manor hoàn thành năm 2007.)
+- Sáng, Nhà triển lãm Pushkin: Tranh, tượng và hiện vật về cuộc đời, sự nghiệp của Pushkin và văn hoá Nga. Thử vodka.
+- 12:00 Ăn trưa.
+- Chiều, Cầu kính đường sắt Trung Đông: Cầu sắt cũ bắc qua sông Tùng Hoa, nay thành lối đi bộ có sàn kính. (Thú vị: xây năm 1900–1901, cây cầu đầu tiên bắc qua sông Tùng Hoa; tàu ngừng chạy năm 2014, mở lại cho người đi bộ từ năm 2016.)
+- Chiều, Quảng trường Nhà thờ Sophia: Nay là Bảo tàng nghệ thuật kiến trúc Cáp Nhĩ Tân. Lên đèn lúc chạng vạng là đẹp nhất. (Thú vị: nhà thờ gỗ ban đầu dựng năm 1907 cho quân Nga; toà gạch đỏ hiện nay xây 1923–1932, cao hơn 50 m, được coi là nhà thờ Chính thống giáo lớn nhất Viễn Đông.)
+- Chiều, Phố cổ Baroque Trung Hoa (Lão Đạo Ngoại): Mua quà lưu niệm, ăn vặt. (Thú vị: do thương nhân Trung Hoa xây những năm 1920, mặt tiền Baroque phương Tây nhưng trang trí hoa mẫu đơn, con dơi và chữ Hán.)
+- Tối, Lẩu Cung điện băng Shangri-La [quà tặng tour]: Bữa lẩu tặng kèm của tour, ngồi trong không gian dựng bằng băng. (Thú vị: không gian được dựng lại từ băng mỗi mùa đông, bên trong vẫn dưới 0°C.)
+
+## Ngày 6: Cáp Nhĩ Tân → Hà Nội
+- Hành trình: Bay qua Thành Đô, cả ngày di chuyển. Bữa ăn: Ăn sáng đóng hộp.
+- Nghỉ đêm: Nghỉ ở khách sạn gần sân bay Thành Đô khi quá cảnh.
+- Thời tiết: Thành Đô 4–10°C; Hà Nội 15–20°C.
+- Trang phục: Dậy 03:30, bay cả ngày, về Hà Nội ấm hơn 30–40°C. Mặc theo lớp thoải mái, gập áo phao bỏ balo hoặc vali.
+- 03:30 Trả phòng, ra sân bay: Ăn sáng đóng hộp của khách sạn. Bay 3U6810 (07:10–11:40) đi Thành Đô.
+- 11:40 Quá cảnh Thành Đô: Lấy hành lý, check-in lại. Đoàn được nghỉ ở khách sạn gần sân bay.
+- 22:00 Về tới Nội Bài: Bay 3U3905 (20:40–22:00). Xe Vietravel đưa về điểm hẹn ban đầu.
+
+## Tài liệu gốc của tour (Vietravel, mã NNHAN3803)
+Chương trình: Thành Đô - Cáp Nhĩ Tân – Làng Tuyết cổ tích – Hành lang tuyết Họa Lang - Thế giới Băng Tuyết – Volga Manor - Công viên Nga thu nhỏ giữa lòng Đông Bắc Trung Quốc (thưởng thức Lẩu Cung điện lâu đài băng giá Shangri-la). Thời gian: 6 ngày 5 đêm. Hãng hàng không: Sichuan Airlines (3U).
+
+### Giá tour (VNĐ)
+- Khởi hành 18/12: 31.900.000 (người lớn và trẻ em từ 12 tuổi); phụ thu phòng đơn 6.500.000.
+- Khởi hành 25/12 (dịp Noel) và 01/01/2027 (Tết Dương lịch): 35.900.000; phụ thu phòng đơn 7.500.000.
+- Khởi hành 08/01 và 15/01/2027: 32.900.000; phụ thu phòng đơn 6.500.000.
+- Trẻ em 2–11 tuổi: 90% giá người lớn (không giường riêng) hoặc 100% (có giường riêng); dưới 2 tuổi: 30%. Nếu chỉ đi 1 người lớn và 1 trẻ dưới 11 tuổi, trẻ đóng 100% để chung 1 phòng.
+- (Ghi chú: giá thực tế của chuyến đi này là 30.900.000 đ/người cho chuyến ngày 08/01/2027, tức giá gốc 32.900.000 trừ 2.000.000 ưu đãi đặt sớm (early bird).)
+
+### Lịch trình rút gọn
+- Ngày 1: Hà Nội – Cáp Nhĩ Tân, máy bay, ăn 1 bữa, nghỉ Cáp Nhĩ Tân.
+- Ngày 2: Cáp Nhĩ Tân – Yabuli, 210 km ~2–3 tiếng, ô tô, ăn 3 bữa, nghỉ Yabuli.
+- Ngày 3: Yabuli – Làng Tuyết, 90 km ~2,5–3 tiếng, ô tô, ăn 3 bữa, nghỉ Làng Tuyết Hương.
+- Ngày 4: Làng Tuyết – Cáp Nhĩ Tân, ô tô, ăn 3 bữa, nghỉ Cáp Nhĩ Tân.
+- Ngày 5: Cáp Nhĩ Tân – Volga Manor (khoảng 1 giờ mỗi chiều), ô tô, ăn 3 bữa, nghỉ Cáp Nhĩ Tân.
+- Ngày 6: Cáp Nhĩ Tân – Hà Nội, máy bay, ăn sáng.
+
+### Điểm nhấn của tour
+- Làng Tuyết cổ tích & Thế giới Băng Tuyết; Volga Manor – nước Nga thu nhỏ, thưởng thức vodka & văn hóa Pushkin.
+- Check-in biểu tượng Harbin: Phố Trung Ương, Nhà thờ Sophia, cầu kính đường sắt Trung Đông, phố Baroque.
+- Ẩm thực Đông Bắc: lẩu nóng, buffet nướng. Bay khung giờ thuận lợi, nối chuyến hợp lý.
+- Khách sạn 4*–5* trung tâm Harbin, 1 đêm homestay Làng Tuyết, 1 đêm tại khu trượt tuyết lớn nhất (Yabuli).
+- Tặng: 1 bữa Lẩu Cung điện băng Shangri-la; box quà giữ ấm (10 miếng dán giữ nhiệt, bịt tai, găng tay, mũ len, khẩu trang); trải nghiệm xe kéo trượt tuyết và vòng quay trượt tuyết; vé gồm 2 tiếng trượt tuyết + giày, ván, gậy trượt.
+- Tour thuần túy tham quan, không shopping.
+
+### Giờ bay dự kiến (quá cảnh Thành Đô)
+- Chiều đi: 3U3906 (09:00–12:10) & 3U6805 (14:25–18:15).
+- Chiều về: 3U6810 (07:10–11:40) & 3U3905 (20:40–22:00).
+
+### Ghi chú chi tiết trong tài liệu gốc
+- Ngày 2: vé tham quan gồm 2 tiếng trượt tuyết + giày, ván, gậy. Xe trượt tuyết ngựa kéo (phương tiện đặc trưng vùng Đông Bắc từ 200 năm trước) tự túc 200 RMB/khách.
+- Ngày 3: Ga Yaxue – Hành lang băng tuyết Họa Lang, xe kéo trượt tuyết và vòng quay trượt tuyết (380 RMB, đã gồm). Tuỳ chọn xe kéo + mô tô tuyết lên đỉnh Datudingzi: 480 tệ/khách. Làng Tuyết được mệnh danh "Tuyết Hương Đệ Nhất Trung Quốc"; tối lên đèn rực rỡ.
+- Ngày 4: Phố đi bộ Trung Ương (71 toà nhà châu Âu và giả châu Âu, 13 toà Phục hưng/Baroque/Eclectic được bảo tồn; thử kem lạnh và xúc xích nóng), Công viên Stalin (Tháp tưởng niệm lũ lụt, kiến trúc Greco-Roman Nga, 16 tác phẩm điêu khắc), Bảo tàng Socola thủ công Nga, Nhà hát lớn (tham quan bên ngoài), Thế giới Băng Tuyết (dự kiến mở sau 25/12 đến cuối tháng 2, tuỳ thời tiết). 20:00 buffet thịt nướng Đông Bắc.
+- Ngày 5: Volga Manor (điểm du lịch 5A quốc gia; Nhà thờ St. Nicola bị phá năm 1966, phục dựng năm 2007; Nhà triển lãm Pushkin), Cầu kính đường sắt Trung Đông, Quảng trường Nhà thờ Sophia (xây từ 1907), khu phố cổ Baroque Trung Hoa, lẩu cung điện băng Shangri-la.
+- Ngày 6: 03:30 trả phòng ra sân bay, ăn sáng đóng gói. Thời gian quá cảnh ở Thành Đô, công ty sắp xếp khách sạn gần sân bay để nghỉ. 22:00 về Nội Bài, xe Vietravel đưa về điểm hẹn.
+- Thời gian và hành trình có thể đổi thứ tự tuỳ điều kiện thực tế. Khách sạn có thể cách trung tâm 1–1,5 giờ xe vào mùa cao điểm, lễ, Tết.
+
+### Tour bao gồm
+- Vé máy bay khứ hồi gồm hành lý (7kg xách tay & 23kg ký gửi). Chặng đi qua Thành Đô: hành lý chuyển thẳng tới Cáp Nhĩ Tân. Chặng về: lấy hành lý ở Thành Đô và check-in lại.
+- 3 đêm khách sạn 4*–5* Cáp Nhĩ Tân (Taiping Lake Hot Spring Hotel hoặc tương đương), 1 đêm Làng Tuyết (Xuexiang Linjia Meiyuan Homestay, Love Dogxiongling Inn hoặc tương đương), 1 đêm Yabuli (Yabuli Cloud Pine Resort hoặc tương đương).
+- Các bữa ăn theo chương trình, mức 50–120 RMB/bữa/khách. Visa đoàn nhập cảnh Trung Quốc. Mỗi người 1 chai nước/ngày.
+- Hướng dẫn viên; vé tham quan Volga Manor, Thế giới Băng Tuyết, Hành lang tuyết Họa Lang & xe kéo tuyết, vòng quay trượt tuyết, trượt tuyết Yabuli.
+- Quà tặng Vietravel; bảo hiểm du lịch nước ngoài tối đa 20.000 USD/sự vụ; VAT.
+
+### Tour không bao gồm
+- Phí phòng đơn; nước uống (bia rượu trong bữa ăn), điện thoại, giặt ủi, hành lý quá cước.
+- Chi phí cá nhân ngoài chương trình; phí visa dán Trung Quốc nếu không làm được visa đoàn.
+- Phí dời ngày, đổi chặng, nâng hạng vé máy bay.
+- Tiền bồi dưỡng hướng dẫn viên và tài xế địa phương tối thiểu 10 USD/ngày/người.
+
+### Quy trình đăng ký và điều kiện
+- Đăng ký trước 20 ngày: nộp 1 file scan trang thông tin hộ chiếu (trang 2–3) và 1 ảnh 4x6 nền trắng, áo màu sẫm, hở tai, hở trán, không đeo kính/trang sức, định dạng JPG. Ký hợp đồng và đặt cọc 50% giá tour.
+- Vietravel làm visa đoàn. Nếu không đạt visa: hoàn tiền cọc sau khi trừ phí visa (2.000.000đ) và chi phí vé, dịch vụ theo quy định.
+- Đoàn dưới 15 khách không khởi hành (báo hoãn trước 10 ngày); bất khả kháng thì bảo lưu cọc và ghép đoàn trong 3 tháng hoặc hoàn tiền sau khi trừ chi phí đã thực hiện.
+- Phạt huỷ ngày thường: trước 25 ngày 25%; 14–24 ngày 50%; 10–13 ngày 70%; 2–9 ngày 90%; 1 ngày 100%.
+- Phạt huỷ ngày lễ, Tết: trước 45 ngày 25%; 30–44 ngày 50%; 25–29 ngày 70%; 10–24 ngày 90%; 1–9 ngày 100% (tuỳ quy định hãng bay và đối tác).
+- Hộ chiếu còn hạn trên 6 tháng sau ngày kết thúc tour. Khách nước ngoài/Việt Kiều mang đủ giấy tờ (hộ chiếu, visa tái nhập Việt Nam…).
+- Khách phẫu thuật thẩm mỹ (nâng mũi, cắt mí, gọt cằm) nên đổi hộ chiếu và mang giấy xác nhận của bệnh viện.
+- 70–<75 tuổi: ký cam kết sức khoẻ. Từ 75 tuổi: cần giấy xác nhận sức khoẻ của bác sĩ, cam kết sức khoẻ, có người thân dưới 60 tuổi đi cùng, khuyến khích mua bảo hiểm cao cấp. Không nhận khách từ 80 tuổi. Không nhận khách mang thai từ 5 tháng; báo khi đăng ký nếu mang thai.
+- Trẻ em không đi cùng bố mẹ: hộ chiếu riêng, giấy uỷ quyền của cha mẹ và xác nhận của phường/xã nơi thường trú.
+- Xuất hoá đơn đỏ: báo ngay khi đặt tour, muộn nhất 7 ngày sau khi kết thúc tour. Phòng đơn hoặc nhóm lẻ 3, 5, 7 khách không có người ghép phòng phải trả phụ thu.
+- Bảo hiểm chỉ áp dụng trong thời gian tour (và điều trị tiếp theo chỉ định y tế sau tour, theo chứng từ).
+- Liên hệ: Phòng Du lịch nước ngoài – Vietravel Hà Nội, 03 Hai Bà Trưng, phường Cửa Nam, Hà Nội. Tel 024.3933.1978, Hotline 0983 16 00 22.
+
+## Lưu ý
+- Dữ liệu chung (outfit, checklist, chi phí, điểm đã đến) lưu trong Cloud Firestore và công khai; không lưu thông tin nhạy cảm.
+- Ảnh: tài liệu tour Vietravel và Wikimedia Commons; bản đồ © OpenStreetMap contributors.
