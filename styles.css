@@ -1,7 +1,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#eef4f9,#0a1420);--ink:light-dark(#0d1b2a,#e8f0f8);--mut:light-dark(#4d6278,#9bb0c6);--card:light-dark(#fff,#122235);--line:light-dark(#d6e2ec,#22374f);--ice:light-dark(#1f6fc4,#7cc4ff);--ice2:light-dark(#dcebf9,#16324f);--red:#e2412b;--gold:light-dark(#b9770e,#ffc164);--night:#0b1a2e}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:radial-gradient(1200px 400px at 80% 0%,#1d4a7a55,transparent),radial-gradient(800px 300px at 0% 100%,#e2412b22,transparent),var(--night);background-attachment:fixed;color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;position:relative;isolation:isolate}
+body{margin:0;background-color:var(--night);background-image:radial-gradient(ellipse at 12% 12%,#3987b866,transparent 42%),radial-gradient(ellipse at 88% 20%,#6554a566,transparent 40%),radial-gradient(ellipse at 52% 90%,#20758a55,transparent 48%),linear-gradient(145deg,#0a192e 0%,#142c48 48%,#0a1d32 100%);background-attachment:fixed;color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;position:relative;isolation:isolate}
 main{position:relative;z-index:1}
 h1,h2,h3,h4{line-height:1.12;margin:0}
 button,input,select,textarea{font:inherit;color:inherit}

@@ -27,13 +27,15 @@ const { chromium } = require('playwright');
       return {
         bodyColor: body.backgroundColor,
         gradientCount: (body.backgroundImage.match(/radial-gradient/g) || []).length,
+        hasLinearGradient: body.backgroundImage.includes('linear-gradient'),
         attachment: body.backgroundAttachment,
         heroColor: hero.backgroundColor,
         contentAboveSnow: Number(main.zIndex) > Number(snowStyle.zIndex)
       };
     }), {
       bodyColor: 'rgb(11, 26, 46)',
-      gradientCount: 2,
+      gradientCount: 3,
+      hasLinearGradient: true,
       attachment: 'fixed',
       heroColor: 'rgba(0, 0, 0, 0)',
       contentAboveSnow: true
