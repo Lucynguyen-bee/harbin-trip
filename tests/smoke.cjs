@@ -16,6 +16,25 @@ const { chromium } = require('playwright');
     assert.equal(await snow.isVisible(), true);
     assert.equal(await snow.evaluate(element => getComputedStyle(element).pointerEvents), 'none');
     assert.equal(await snow.evaluate(element => getComputedStyle(element).position), 'fixed');
+    assert.deepEqual(await page.evaluate(() => {
+      const body = getComputedStyle(document.body);
+      const hero = getComputedStyle(document.querySelector('.hero'));
+      const main = getComputedStyle(document.querySelector('main'));
+      const snowStyle = getComputedStyle(document.querySelector('.snowfall'));
+      return {
+        bodyColor: body.backgroundColor,
+        gradientCount: (body.backgroundImage.match(/radial-gradient/g) || []).length,
+        attachment: body.backgroundAttachment,
+        heroColor: hero.backgroundColor,
+        contentAboveSnow: Number(main.zIndex) > Number(snowStyle.zIndex)
+      };
+    }), {
+      bodyColor: 'rgb(11, 26, 46)',
+      gradientCount: 2,
+      attachment: 'fixed',
+      heroColor: 'rgba(0, 0, 0, 0)',
+      contentAboveSnow: true
+    });
     assert.deepEqual(await snow.evaluate(element => {
       const rect = element.getBoundingClientRect();
       return [rect.left, rect.top, rect.width, rect.height];
