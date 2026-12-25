@@ -73,6 +73,7 @@ input,select,textarea{font-size:16px;background:var(--card);border:1.5px solid v
 .daynav button.active.today{border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 6px 18px -4px color-mix(in srgb,var(--red) 60%,transparent)}
 @media(prefers-reduced-motion:reduce){.daynav button{transition:none}.daynav button.active{transform:none}}
 @media(max-width:760px){.daynav{top:96px}}
+.time-note{margin:18px 0 -8px;color:var(--mut);font-size:13px}
 .days{padding:26px 0 60px;display:grid;gap:30px}
 .day{background:var(--card);border-radius:24px;overflow:hidden;border:1px solid var(--line);scroll-margin-top:130px}
 .dhead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}

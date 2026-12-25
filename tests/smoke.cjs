@@ -83,6 +83,21 @@ const { chromium } = require('playwright');
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     assert.equal(await snow.isVisible(), true);
     await page.waitForFunction(() => document.querySelector('#sync').textContent.includes('✓'));
+    const timesByDay = await page.locator('.day').evaluateAll(days => days.map(day =>
+      [...day.querySelectorAll('.stop .tm')].map(time => time.textContent.trim())
+    ));
+    for (const times of timesByDay) {
+      assert.ok(times.every(time => /^~?(?:[01]\d|2[0-3]):[0-5]\d$/.test(time)));
+      const minutes = times.map(time => {
+        const [hours, mins] = time.replace('~', '').split(':').map(Number);
+        return hours * 60 + mins;
+      });
+      assert.deepEqual(minutes, [...minutes].sort((a, b) => a - b));
+    }
+    assert.match(await page.locator('.time-note').textContent(), /ước tính/);
+    assert.equal(await page.locator('.stop[data-stop="d3-datu"] .tm').textContent(), '~10:30');
+    assert.match(await page.locator('.stop[data-stop="d3-datu"] .tag').textContent(), /Tự túc/);
+    assert.equal(await page.locator('.stop[data-stop="d1-bay"] .tm').textContent(), '09:00');
     const corridor = page.locator('.stop[data-stop="d3-hl"]');
     const snowmobile = page.locator('.stop[data-stop="d3-datu"]');
     assert.equal(await corridor.locator('.gal img').count(), 2);
@@ -161,6 +176,8 @@ const { chromium } = require('playwright');
     assert.match(await page.locator('[data-v="d1-den"]').textContent(), /Đã đến/);
     assert.equal(await page.locator('textarea[data-stop="d1-den"]').inputValue(), 'Kỷ niệm chuyến đi');
     await page.locator('a[href="#ban-do"]').click();
+    await page.locator('[data-p="d3-hl"]').first().click();
+    assert.match(await page.locator('#mDetail').textContent(), /~09:00/);
     assert.equal(await snow.isVisible(), true);
     await page.locator('label[for="snow-toggle"]').click();
     assert.equal(await snow.isVisible(), false);

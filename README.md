@@ -6,6 +6,8 @@ Gồm: lịch trình từng ngày có ảnh và giới thiệu địa điểm, b
 
 Nhấn vào ảnh để xem toàn màn hình; chọn ảnh thu nhỏ hoặc dùng phím mũi tên để chuyển ảnh. Giữ Ctrl và cuộn chuột để phóng to/thu nhỏ; có thể kéo ảnh khi đã phóng to và nhấn Esc để đóng.
 
+Giờ có dấu `~` trong lịch trình là ước tính, không phải giờ xác nhận của tour và có thể thay đổi theo hướng dẫn viên, thời tiết và di chuyển.
+
 ## Chạy trang
 
 Trang dùng HTML, CSS và JavaScript thuần, không cần bước build. Chạy từ thư mục dự án:
