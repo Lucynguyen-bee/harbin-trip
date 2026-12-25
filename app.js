@@ -637,3 +637,24 @@ setInterval(()=>{weather.ensure(weatherDates());patchWeather()},30*60*1000);
     if(firstS&&!sn.metadata.fromCache){firstS=false;done()}},onError);
 })();
 }
+
+/* ---------------- NGÀY ĐANG XEM ---------------- */
+let focusDay=-1,focusTick=0;
+function updateFocusDay(){
+  focusTick=0;
+  const nav=$("dayNav"),days=[...document.querySelectorAll("#days .day")];
+  if(!nav||!days.length||$("v-lich-trinh").hidden)return;
+  const line=nav.parentElement.getBoundingClientRect().bottom+24;
+  let idx=0;days.forEach((el,i)=>{if(el.getBoundingClientRect().top<=line)idx=i});
+  if(idx===focusDay)return;
+  focusDay=idx;
+  [...nav.children].forEach((b,i)=>{
+    const on=i===idx;b.classList.toggle("active",on);
+    if(on){b.setAttribute("aria-current","true");const nr=nav.getBoundingClientRect(),br=b.getBoundingClientRect();nav.scrollTo({left:nav.scrollLeft+br.left-nr.left-(nr.width-br.width)/2,behavior:"smooth"})}else b.removeAttribute("aria-current");
+  });
+}
+const queueFocusDay=()=>{if(!focusTick)focusTick=requestAnimationFrame(updateFocusDay)};
+addEventListener("scroll",queueFocusDay,{passive:true});
+addEventListener("resize",queueFocusDay);
+addEventListener("hashchange",()=>{focusDay=-1;queueFocusDay()});
+setTimeout(()=>{focusDay=-1;updateFocusDay()},400);
