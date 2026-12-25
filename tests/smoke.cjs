@@ -83,6 +83,11 @@ const { chromium } = require('playwright');
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     assert.equal(await snow.isVisible(), true);
     await page.waitForFunction(() => document.querySelector('#sync').textContent.includes('✓'));
+    for (const id of ['d3-hl', 'd3-datu']) {
+      const stop = page.locator(`.stop[data-stop="${id}"]`);
+      assert.equal(await stop.locator('[data-lb]').count(), 0);
+      assert.match(await stop.locator('.cr').textContent(), /Chưa có ảnh xác minh/);
+    }
     assert.equal(await page.locator('#importLocal').count(), 0);
     assert.equal(await page.evaluate(() => 'importLocal' in window.tripStorage), false);
     await page.evaluate(async () => {

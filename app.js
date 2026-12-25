@@ -17,13 +17,13 @@ const DAYS=[
  {id:"d2-yab",t:"12:00",n:"Khu nghỉ dưỡng trượt tuyết quốc tế Yabuli",d:"Ăn trưa tại nhà hàng khu thắng cảnh, sau đó tham quan, chụp ảnh.",g:["wm-yabuli-00","wm-yabuli-05","wm-yabuli-11"],ll:[44.77,128.47],m:"r",f:"Yabuli từng tổ chức Đại hội Thể thao Mùa đông châu Á 1996, Universiade Mùa đông 2009, và các môn trượt tuyết núi cao của Á vận hội Mùa đông Cáp Nhĩ Tân 2025."},
  {id:"d2-ski",g:["wm-yabuli-05"],t:"Chiều",n:"2 tiếng trượt tuyết",d:"Đã gồm giày, ván và gậy trượt. Người mới nên nhờ hướng dẫn tại chỗ và chọn dốc cho người mới tập.",inc:"Đã gồm trong tour"},
  {id:"d2-ngua",img:"xe-ngua",t:"Chiều",n:"Xe trượt tuyết ngựa kéo",d:"Phương tiện đặc trưng của vùng Đông Bắc từ khoảng 200 năm trước.",opt:"Tự túc 200 ¥"},
- {id:"d2-toi",g:["wm-yabuli-11"],t:"Tối",n:"Ăn tối, nghỉ đêm tại Yabuli",d:"Ngủ ngay trong khu trượt tuyết lớn nhất vùng Cáp Nhĩ Tân."}]},
+ {id:"d2-toi",t:"Tối",n:"Ăn tối, nghỉ đêm tại Yabuli",d:"Ngủ ngay trong khu trượt tuyết lớn nhất vùng Cáp Nhĩ Tân."}]},
 {n:3,title:"Làng Tuyết cổ tích",img:"wm-langtuyet-13",route:"Yabuli → Ga Yaxue → Làng Tuyết",dist:"90 km · 2,5–3 tiếng",veh:"Ô tô",meals:"Sáng, trưa, tối",stay:"Homestay Làng Tuyết (Xuexiang Linjia Meiyuan, Love Dogxiongling Inn hoặc tương đương)",wx:{hi:-15,lo:-28,where:"Làng Tuyết"},
  outfit:"Ngày lạnh nhất chuyến. Buổi tối làng lên đèn: áo phao màu nổi (đỏ, vàng, trắng kem) lên hình rất đẹp giữa tuyết trắng và đèn lồng đỏ. Thêm miếng dán giữ nhiệt ở lưng và bàn chân.",
  stops:[
- {id:"d3-sang",g:["wm-langtuyet-morning"],t:"07:00",n:"Ăn sáng giữa rừng tuyết",d:"Trả phòng, lên đường đi Làng Tuyết."},
- {id:"d3-hl",g:["wm-xuexiang-sleigh"],t:"Sáng",n:"Ga Yaxue · Hành lang tuyết Họa Lang",d:"Trải nghiệm xe kéo trượt tuyết và vòng quay trượt tuyết, trị giá 380 ¥.",inc:"Đã gồm trong tour",ll:[44.6,128.36],m:"r",f:"Tên “Yaxue” ghép từ chữ đầu của Yabuli (Á) và Xuexiang (Tuyết Hương), hai đầu của cung đường tuyết này."},
- {id:"d3-datu",g:["wm-datu-01"],t:"Tuỳ chọn",n:"Mô tô tuyết lên đỉnh Đại Đồ Đỉnh Tử",d:"Xe kéo + mô tô trượt tuyết lên một trong những đỉnh cao nhất Hắc Long Giang, ngắm toàn cảnh rừng phủ tuyết.",opt:"Tự túc 480 ¥",ll:[44.46,128.08],m:"r",f:"Đại Đồ Đỉnh Tử cao khoảng 1.690 m, thường được xem là đỉnh cao nhất tỉnh Hắc Long Giang."},
+ {id:"d3-sang",t:"07:00",n:"Ăn sáng giữa rừng tuyết",d:"Trả phòng, lên đường đi Làng Tuyết."},
+ {id:"d3-hl",photoPending:true,t:"Sáng",n:"Ga Yaxue · Hành lang tuyết Họa Lang",d:"Trải nghiệm xe kéo trượt tuyết và vòng quay trượt tuyết, trị giá 380 ¥.",inc:"Đã gồm trong tour",ll:[44.6,128.36],m:"r",f:"Tên “Yaxue” ghép từ chữ đầu của Yabuli (Á) và Xuexiang (Tuyết Hương), hai đầu của cung đường tuyết này."},
+ {id:"d3-datu",photoPending:true,t:"Tuỳ chọn",n:"Mô tô tuyết lên đỉnh Đại Đồ Đỉnh Tử",d:"Xe kéo + mô tô trượt tuyết lên một trong những đỉnh cao nhất Hắc Long Giang, ngắm toàn cảnh rừng phủ tuyết.",opt:"Tự túc 480 ¥",ll:[44.46,128.08],m:"r",f:"Đại Đồ Đỉnh Tử cao khoảng 1.690 m, thường được xem là đỉnh cao nhất tỉnh Hắc Long Giang."},
  {id:"d3-trua",g:["wm-food-guobao-02"],t:"12:00",n:"Ăn trưa tại nhà hàng",d:""},
  {id:"d3-lang",t:"18:30",n:"Làng Tuyết Hương lên đèn",d:"Ăn tối, dạo làng dưới ánh đèn lồng và tuyết rơi, ngồi uống trà nóng ngắm tuyết. Nghỉ đêm trong homestay.",g:["wm-langtuyet-13","wm-langtuyet-06","wm-langtuyet-11","wm-langtuyet-05","wm-xuexiang-01"],ll:[44.39,128.27],m:"r",f:"Tuyết ở đây rơi tới 7 tháng mỗi năm và ẩm, dính nên đọng thành những “cây nấm tuyết” tròn trên mái nhà. Ngôi làng nổi tiếng sau khi show “Bố ơi mình đi đâu thế” bản Trung quay tại đây năm 2013."},
  {id:"d3-nuoc",g:["wm-xuexiang-water"],img:"te-nuoc",t:"Tối",n:"Thử “tạt nước sôi thành tuyết”",d:"Ở −25°C, ca nước sôi hất lên trời biến thành mây băng tức thì. Hất theo chiều gió, tránh xa người khác."}]},
@@ -33,7 +33,7 @@ const DAYS=[
  {id:"d4-sang",g:["wm-food-bf-05"],t:"07:00",n:"Ăn sáng, về Cáp Nhĩ Tân",d:""},
  {id:"d4-pho",t:"Trưa",n:"Phố đi bộ Trung Ương",d:"71 toà nhà phong cách châu Âu, 13 công trình Phục hưng, Baroque, Chiết trung được bảo tồn. Thử kem que và xúc xích đỏ nóng.",g:["wm-trungson-00","wm-trungson-07","wm-trungson-08","wm-trungson-11"],ll:[45.773,126.616],m:"c",f:"Mặt phố lát đá vuông từ năm 1924. Kem Madie'er bán ở đây từ năm 1906, người địa phương ăn kem ngay giữa trời −20°C."},
  {id:"d4-stalin",t:"Trưa",n:"Công viên Stalin & Tháp tưởng niệm lũ lụt",d:"Dải công viên ven sông Tùng Hoa với tháp kiểu Hy Lạp – La Mã và nhiều tượng điêu khắc.",g:["wm-river-00"],ll:[45.781,126.62],m:"c",f:"Tháp được dựng năm 1958 để ghi nhớ lần thành phố chống trận lũ lớn năm 1957. Mùa đông, mặt sông đóng băng dày, người dân trượt băng và chơi xe trượt ngay trên sông."},
- {id:"d4-choco",img:"pho-trung-uong",t:"Trưa",n:"Bảo tàng Socola thủ công Nga",d:"Nếm thử socola làm thủ công theo công thức kiểu Nga.",ll:[45.768,126.608],m:"c"},
+ {id:"d4-choco",t:"Trưa",n:"Bảo tàng Socola thủ công Nga",d:"Nếm thử socola làm thủ công theo công thức kiểu Nga.",ll:[45.768,126.608],m:"c"},
  {id:"d4-trua",g:["wm-food-guobao-03"],t:"12:00",n:"Ăn trưa",d:""},
  {id:"d4-nhahat",t:"Chiều",n:"Nhà hát lớn Cáp Nhĩ Tân",d:"Tham quan bên ngoài công trình kiến trúc uốn lượn như đồi tuyết.",g:["wm-opera-01","wm-opera-06","wm-opera-05"],ll:[45.806,126.596],m:"c",f:"Do văn phòng MAD của kiến trúc sư Mã Nham Tùng thiết kế, hoàn thành năm 2015, nằm giữa vùng đất ngập nước phía bắc sông."},
  {id:"d4-bang",t:"Chiều tối",n:"Thế giới Băng Tuyết",d:"Tượng băng khổng lồ phát sáng, cầu trượt băng và nhiều trò mùa đông. Đẹp nhất khi trời tối hẳn, khoảng sau 16:30.",g:["wm-bangtuyet-09","wm-bangtuyet-15","wm-bangtuyet-10","wm-bangtuyet-19"],inc:"Đã gồm vé",ll:[45.792,126.563],m:"c",f:"Lễ hội bắt đầu từ năm 1999 để đón thiên niên kỷ mới. Các khối băng được cắt từ chính mặt sông Tùng Hoa đóng băng."},
@@ -43,7 +43,7 @@ const DAYS=[
  stops:[
  {id:"d5-sang",g:["wm-food-bf-03"],t:"07:30",n:"Ăn sáng",d:""},
  {id:"d5-volga",t:"08:30",n:"Trang trại Volga Manor",d:"Công viên Nga thu nhỏ, điểm du lịch 5A quốc gia, cảnh quan và kiến trúc Nga.",img:"volga-2",inc:"Đã gồm vé",ll:[45.56,126.9],m:"r",f:"Nhà thờ Thánh Nicholas bằng gỗ gốc từng là biểu tượng đầu tiên của Cáp Nhĩ Tân, dựng khoảng năm 1900. Nhà thờ bị phá năm 1966, và bản phục dựng ở Volga Manor hoàn thành năm 2007."},
- {id:"d5-push",img:"volga",t:"Sáng",n:"Nhà triển lãm Pushkin",d:"Tranh, tượng và hiện vật về cuộc đời, sự nghiệp của Pushkin và văn hoá Nga. Thử vodka."},
+ {id:"d5-push",t:"Sáng",n:"Nhà triển lãm Pushkin",d:"Tranh, tượng và hiện vật về cuộc đời, sự nghiệp của Pushkin và văn hoá Nga. Thử vodka."},
  {id:"d5-trua",g:["wm-food-bbq-02"],t:"12:00",n:"Ăn trưa",d:""},
  {id:"d5-cau",t:"Chiều",n:"Cầu kính đường sắt Trung Đông",d:"Cầu sắt cũ bắc qua sông Tùng Hoa, nay thành lối đi bộ có sàn kính.",g:["wm-bridge-05","wm-bridge-07"],ll:[45.785,126.633],m:"c",f:"Cầu xây năm 1900–1901, là cây cầu đầu tiên bắc qua sông Tùng Hoa. Tàu ngừng chạy năm 2014, và cầu mở lại cho người đi bộ từ năm 2016."},
  {id:"d5-sophia",t:"Chiều",n:"Quảng trường Nhà thờ Sophia",d:"Nay là Bảo tàng nghệ thuật kiến trúc Cáp Nhĩ Tân. Lên đèn lúc chạng vạng là đẹp nhất.",g:["wm-sophia-00","wm-sophia-07","wm-sophia-11"],ll:[45.77,126.627],m:"c",f:"Nhà thờ gỗ ban đầu dựng năm 1907 cho quân Nga. Toà gạch đỏ ngày nay xây từ 1923 đến 1932, cao hơn 50 m, được coi là nhà thờ Chính thống giáo lớn nhất Viễn Đông."},
@@ -242,6 +242,7 @@ function renderDays(){
         <div><h4>${esc(s.n)}${s.inc?`<span class="tag inc">${esc(s.inc)}</span>`:""}${s.opt?`<span class="tag">${esc(s.opt)}</span>`:""}</h4>
         ${s.d?`<p>${mapText(s.d)}</p>`:""}
         ${MAPQ[s.id]&&s.id!=="d1-tap"?`<p><a class="place-link" href="${esc(gmap(s.id))}" target="_blank" rel="noopener">Địa điểm: ${esc(s.n)} ↗</a></p>`:""}
+        ${s.photoPending?`<p class="cr">Chưa có ảnh xác minh đúng địa điểm này.</p>`:""}
         ${s.g?`<div class="gal">${s.g.map(k=>`<img src="img/${k}.jpg" alt="${esc(s.n)}" data-lb="img/${k}.jpg" role="button" tabindex="0" data-cr="${k}" loading="lazy">`).join("")}</div><div class="cr">Ảnh: ${[...new Set(s.g.map(k=>CR[k].a))].map(esc).join(", ")} · Wikimedia Commons</div>`:""}${s.img?`<div class="ph" data-lb="img/${s.img}.jpg" role="button" tabindex="0" aria-label="Xem ảnh ${esc(s.n)}"><img src="img/${s.img}.jpg" alt="${esc(s.n)}" loading="lazy"></div>`:""}
         ${s.f?`<div class="fact"><b>Có thể bạn chưa biết</b>${mapText(s.f)}</div>`:""}
         ${infoBlock(s)}
