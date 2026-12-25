@@ -125,7 +125,7 @@ const EX={"d2-yab": "wm-yabuli-00", "d2-ngua": "xe-ngua", "d3-lang": "wm-langtuy
 function vlogBlock(s){
   const v=VLOG[s.id];if(!v)return"";
   return `<details class="vg"><summary>Gợi ý quay vlog<span>${esc(v.trend)}</span></summary><div class="vgb">
-  ${EX[s.id]?`<figure class="vga"><img src="img/${EX[s.id]}.jpg" alt="Ảnh ví dụ" data-lb="img/${EX[s.id]}.jpg" role="button" tabindex="0" ${CR[EX[s.id]]?`data-cr="${EX[s.id]}"`:""} loading="lazy"><figcaption>Ảnh thật làm ví dụ · ${CR[EX[s.id]]?esc(CR[EX[s.id]].a)+" · Wikimedia Commons":"Vietravel"}</figcaption></figure>`:""}
+  ${EX[s.id]?`<figure class="vga"><img src="img/${EX[s.id]}.jpg" alt="Ảnh ví dụ" data-lb="img/${EX[s.id]}.jpg" role="button" tabindex="0" ${CR[EX[s.id]]?`data-cr="${EX[s.id]}"`:""} loading="lazy"><figcaption>Ảnh thật làm ví dụ</figcaption></figure>`:""}
   <ol>${v.shots.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="vgt"><b>Mẹo:</b> ${esc(v.tip)}</p></div></details>`;
 }
 const INFO={
@@ -225,12 +225,11 @@ function noteBlock(s,ctx){
 }
 function stopGallery(s){
   if(!s.g)return"";
-  const regular=s.g.filter(k=>!CR[k].ref);
   return `<div class="gal">${s.g.map(k=>{
     const c=CR[k],alt=c.ref||s.n;
     const img=`<img src="img/${k}.jpg" alt="${esc(alt)}" data-lb="img/${k}.jpg" role="button" tabindex="0" data-cr="${k}" loading="lazy">`;
-    return c.ref?`<figure>${img}<figcaption>${esc(c.ref)} <a href="${esc(c.p)}" target="_blank" rel="noopener">${esc(c.a)} · Wikimedia Commons</a> · ${c.license?`<a href="${esc(c.license)}" target="_blank" rel="noopener">${esc(c.l)}</a>`:esc(c.l)} · đã thu nhỏ</figcaption></figure>`:img;
-  }).join("")}</div>${regular.length?`<div class="cr">Ảnh: ${[...new Set(regular.map(k=>CR[k].a))].map(esc).join(", ")} · Wikimedia Commons</div>`:""}`;
+    return c.ref?`<figure>${img}<figcaption>${esc(c.ref)}</figcaption></figure>`:img;
+  }).join("")}</div>`;
 }
 function renderDays(){
   const ti=todayIdx();
@@ -551,7 +550,13 @@ function renderGuide(){
 
 /* ---------------- TRÌNH XEM ẢNH ---------------- */
 const LB={items:[],i:0,s:1,x:0,y:0,from:null};
-const lbCapText=it=>it.outfit?"Ảnh outfit":CR[it.cr]?`${CR[it.cr].ref?CR[it.cr].ref+" · ":""}${CR[it.cr].t} · ${CR[it.cr].a} · ${CR[it.cr].l}${CR[it.cr].d?" · "+CR[it.cr].d:""} · Wikimedia Commons`:"Ảnh từ tài liệu tour Vietravel";
+function lbCaption(it,failed=false){
+  const c=CR[it.cr];
+  if(!c)return `${failed?"Không tải được ảnh. ":""}${it.outfit?"Ảnh outfit":"Ảnh từ tài liệu tour Vietravel"}`;
+  const cc=c.l.match(/^CC (BY(?:-SA)?) (\d\.\d)$/);
+  const license=c.license||(cc?`https://creativecommons.org/licenses/${cc[1].toLowerCase()}/${cc[2]}/`:c.l==="CC0"?"https://creativecommons.org/publicdomain/zero/1.0/":"");
+  return `${failed?"Không tải được ảnh. ":""}${c.ref?esc(c.ref)+" · ":""}<a href="${esc(c.p)}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${license?`<a href="${esc(license)}" target="_blank" rel="noopener">${esc(c.l)}</a>`:esc(c.l)}${c.d?" · "+esc(c.d):""} · Wikimedia Commons · đã thu nhỏ`;
+}
 function lbApply(){
   const img=$("lbImg"),st=$("lbStage");
   const mx=Math.max(0,(img.clientWidth*LB.s-st.clientWidth)/2),my=Math.max(0,(img.clientHeight*LB.s-st.clientHeight)/2);
@@ -573,9 +578,9 @@ function lbShow(i){
   LB.i=(i+n)%n;LB.s=1;LB.x=0;LB.y=0;
   const it=LB.items[LB.i],img=$("lbImg");
   img.classList.add("ld");img.onload=()=>{img.classList.remove("ld");lbApply()};
-  img.onerror=()=>{img.classList.remove("ld");$("lbCap").textContent="Không tải được ảnh. "+lbCapText(it)};
+  img.onerror=()=>{img.classList.remove("ld");$("lbCap").innerHTML=lbCaption(it,true)};
   img.src=it.src;img.alt=it.alt;lbApply();
-  $("lbCap").textContent=lbCapText(it);
+  $("lbCap").innerHTML=lbCaption(it);
   $("lbCount").textContent=n>1?`${LB.i+1} / ${n}`:"";
   $("lbPrev").hidden=$("lbNext").hidden=n<2;
   $("lbThumbs").hidden=n<2;
@@ -599,9 +604,9 @@ function closeLb(){
 function lbKey(e){
   const k=e.key;
   if(k==="Tab"){
-    const buttons=[...$("lb").querySelectorAll("button")].filter(b=>b.getClientRects().length);
-    if(e.shiftKey&&document.activeElement===buttons[0]){buttons[buttons.length-1].focus();e.preventDefault()}
-    else if(!e.shiftKey&&document.activeElement===buttons[buttons.length-1]){buttons[0].focus();e.preventDefault()}
+    const controls=[...$("lb").querySelectorAll("button,a[href]")].filter(b=>b.getClientRects().length);
+    if(e.shiftKey&&document.activeElement===controls[0]){controls[controls.length-1].focus();e.preventDefault()}
+    else if(!e.shiftKey&&document.activeElement===controls[controls.length-1]){controls[0].focus();e.preventDefault()}
     return;
   }
   if(e.ctrlKey||e.metaKey||e.altKey)return;
@@ -629,9 +634,9 @@ function lbKey(e){
     if(e.ctrlKey)lbZoomAt(LB.s*Math.exp(-e.deltaY*(e.deltaMode===0?.0025:.05)),e.clientX,e.clientY);
     else if(LB.s>1){LB.x-=e.deltaX;LB.y-=e.deltaY;lbApply()}
   },{passive:false});
-  st.addEventListener("dblclick",e=>{if(e.target.closest(".lbx-btn"))return;LB.s>1?lbZoomAt(1):lbZoomAt(2.5,e.clientX,e.clientY)});
+  st.addEventListener("dblclick",e=>{if(e.target.closest(".lbx-btn,a"))return;LB.s>1?lbZoomAt(1):lbZoomAt(2.5,e.clientX,e.clientY)});
   st.addEventListener("pointerdown",e=>{
-    if(e.target.closest(".lbx-btn"))return;
+    if(e.target.closest(".lbx-btn,a"))return;
     st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts.size===1){moved=false;background=e.target===st}
     if(pts.size===2){const [a,b]=[...pts.values()];pinch=Math.hypot(a.x-b.x,a.y-b.y);pan=null;st.classList.add("pinch")}
     else if(LB.s>1){pan={x:e.clientX,y:e.clientY,ox:LB.x,oy:LB.y};st.classList.add("drag")}
@@ -708,7 +713,6 @@ async function saveNote(id,data){
 function saveSettings(data){if(db&&canEdit&&ready)writeDoc("settings/main",data)}
 function refreshDates(){renderHero();renderDays();fillExSelects();renderExp();renderGuide();renderOutfits();renderCheck();if(selStop)selectStop(selStop)}
 
-$("crList").innerHTML=Object.values(CR).map(c=>`<li><a href="${esc(c.p)}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${esc(c.l)}</li>`).join("");
 /* ---------------- ĐIỀU HƯỚNG ---------------- */
 const VIEWS=["lich-trinh","ban-do","trang-phuc","chuan-bi","chi-phi","cam-nang"];
 function route(){
