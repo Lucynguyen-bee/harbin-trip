@@ -4,6 +4,8 @@ Trang lịch trình chuyến đi Hà Nội → Thành Đô → Cáp Nhĩ Tân �
 
 Gồm: lịch trình từng ngày có ảnh và giới thiệu địa điểm, bản đồ thật (OpenStreetMap), gợi ý quay vlog, góc phối đồ, checklist hành lý và quay vlog, sổ chi tiêu, cẩm nang.
 
+Nhấn vào ảnh để xem toàn màn hình; chọn ảnh thu nhỏ hoặc dùng phím mũi tên để chuyển ảnh. Giữ Ctrl và cuộn chuột để phóng to/thu nhỏ; có thể kéo ảnh khi đã phóng to và nhấn Esc để đóng.
+
 ## Chạy trang
 
 Trang dùng HTML, CSS và JavaScript thuần, không cần bước build. Chạy từ thư mục dự án:

@@ -120,7 +120,7 @@ const EX={"d2-yab": "wm-yabuli-00", "d2-ngua": "xe-ngua", "d3-lang": "wm-langtuy
 function vlogBlock(s){
   const v=VLOG[s.id];if(!v)return"";
   return `<details class="vg"><summary>Gợi ý quay vlog<span>${esc(v.trend)}</span></summary><div class="vgb">
-  ${EX[s.id]?`<figure class="vga"><img src="img/${EX[s.id]}.jpg" alt="Ảnh ví dụ" data-lb="img/${EX[s.id]}.jpg" ${CR[EX[s.id]]?`data-cr="${EX[s.id]}"`:""} loading="lazy"><figcaption>Ảnh thật làm ví dụ · ${CR[EX[s.id]]?esc(CR[EX[s.id]].a)+" · Wikimedia Commons":"Vietravel"}</figcaption></figure>`:""}
+  ${EX[s.id]?`<figure class="vga"><img src="img/${EX[s.id]}.jpg" alt="Ảnh ví dụ" data-lb="img/${EX[s.id]}.jpg" role="button" tabindex="0" ${CR[EX[s.id]]?`data-cr="${EX[s.id]}"`:""} loading="lazy"><figcaption>Ảnh thật làm ví dụ · ${CR[EX[s.id]]?esc(CR[EX[s.id]].a)+" · Wikimedia Commons":"Vietravel"}</figcaption></figure>`:""}
   <ol>${v.shots.map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="vgt"><b>Mẹo:</b> ${esc(v.tip)}</p></div></details>`;
 }
 const INFO={
@@ -226,7 +226,7 @@ function renderDays(){
     const dt=dayDate(i),w=d.wx;
     return `<article class="day" id="day-${i}">
     <div class="dhead">
-      <div class="dimg">${d.img?`<img src="img/${d.img}.jpg" alt="${esc(d.title)}" loading="lazy" data-lb="img/${d.img}.jpg" ${CR[d.img]?`data-cr="${d.img}"`:""}>`:`<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a2e"/><stop offset="1" stop-color="#e2412b"/></linearGradient></defs><rect width="400" height="260" fill="url(#sky)"/><path d="M40 190 Q200 40 360 150" stroke="#fff" stroke-width="2" stroke-dasharray="6 8" fill="none" opacity=".7"/><g transform="translate(300,104) rotate(28)" fill="#fff"><path d="M-22 0 L22 0 L28 -3 L22 -6 L-22 -6 Z"/><path d="M-2 -6 L8 -22 L14 -22 L8 -6Z"/><path d="M-2 0 L8 14 L14 14 L8 0Z"/></g><circle cx="40" cy="190" r="6" fill="#fff"/><circle cx="360" cy="150" r="6" fill="#fff"/></svg>`}
+      <div class="dimg">${d.img?`<img src="img/${d.img}.jpg" alt="${esc(d.title)}" loading="lazy" data-lb="img/${d.img}.jpg" role="button" tabindex="0" ${CR[d.img]?`data-cr="${d.img}"`:""}>`:`<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a2e"/><stop offset="1" stop-color="#e2412b"/></linearGradient></defs><rect width="400" height="260" fill="url(#sky)"/><path d="M40 190 Q200 40 360 150" stroke="#fff" stroke-width="2" stroke-dasharray="6 8" fill="none" opacity=".7"/><g transform="translate(300,104) rotate(28)" fill="#fff"><path d="M-22 0 L22 0 L28 -3 L22 -6 L-22 -6 Z"/><path d="M-2 -6 L8 -22 L14 -22 L8 -6Z"/><path d="M-2 0 L8 14 L14 14 L8 0Z"/></g><circle cx="40" cy="190" r="6" fill="#fff"/><circle cx="360" cy="150" r="6" fill="#fff"/></svg>`}
         <div class="badge">Ngày ${d.n}<small>${WD[dt.getDay()]} ${dd(dt)}</small></div></div>
       <div class="dinfo">
         <div class="date">${esc(d.route)}</div>
@@ -242,7 +242,7 @@ function renderDays(){
         <div><h4>${esc(s.n)}${s.inc?`<span class="tag inc">${esc(s.inc)}</span>`:""}${s.opt?`<span class="tag">${esc(s.opt)}</span>`:""}</h4>
         ${s.d?`<p>${mapText(s.d)}</p>`:""}
         ${MAPQ[s.id]&&s.id!=="d1-tap"?`<p><a class="place-link" href="${esc(gmap(s.id))}" target="_blank" rel="noopener">Địa điểm: ${esc(s.n)} ↗</a></p>`:""}
-        ${s.g?`<div class="gal">${s.g.map(k=>`<img src="img/${k}.jpg" alt="${esc(s.n)}" data-lb="img/${k}.jpg" data-cr="${k}" loading="lazy">`).join("")}</div><div class="cr">Ảnh: ${[...new Set(s.g.map(k=>CR[k].a))].map(esc).join(", ")} · Wikimedia Commons</div>`:""}${s.img?`<div class="ph" data-lb="img/${s.img}.jpg"><img src="img/${s.img}.jpg" alt="${esc(s.n)}" loading="lazy"></div>`:""}
+        ${s.g?`<div class="gal">${s.g.map(k=>`<img src="img/${k}.jpg" alt="${esc(s.n)}" data-lb="img/${k}.jpg" role="button" tabindex="0" data-cr="${k}" loading="lazy">`).join("")}</div><div class="cr">Ảnh: ${[...new Set(s.g.map(k=>CR[k].a))].map(esc).join(", ")} · Wikimedia Commons</div>`:""}${s.img?`<div class="ph" data-lb="img/${s.img}.jpg" role="button" tabindex="0" aria-label="Xem ảnh ${esc(s.n)}"><img src="img/${s.img}.jpg" alt="${esc(s.n)}" loading="lazy"></div>`:""}
         ${s.f?`<div class="fact"><b>Có thể bạn chưa biết</b>${mapText(s.f)}</div>`:""}
         ${infoBlock(s)}
         ${vlogBlock(s)}
@@ -271,7 +271,7 @@ function renderStrips(){
   DAYS.forEach(d=>{
     const el=$("os-"+d.n);if(!el)return;
     const list=outfitsOf(d.n);
-    el.innerHTML=list.length?list.slice(0,6).map(o=>o.asset?`<img src="${blob(o.asset)}" alt="${esc(o.note||"Outfit")}" data-lb="${blob(o.asset)}" loading="lazy">`:`<a class="lnk" href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">Mở link outfit</a>`).join("")+(list.length>6?`<a class="lnk" href="#trang-phuc">+${list.length-6} nữa</a>`:""):`<div class="empty">Chưa có outfit nào cho ngày này.</div>`;
+    el.innerHTML=list.length?list.slice(0,6).map(o=>o.asset?`<img src="${blob(o.asset)}" alt="${esc(o.note||"Outfit")}" data-lb="${blob(o.asset)}" role="button" tabindex="0" loading="lazy">`:`<a class="lnk" href="${esc(safeUrl(o.url))}" target="_blank" rel="noopener">Mở link outfit</a>`).join("")+(list.length>6?`<a class="lnk" href="#trang-phuc">+${list.length-6} nữa</a>`:""):`<div class="empty">Chưa có outfit nào cho ngày này.</div>`;
   });
 }
 
@@ -359,7 +359,7 @@ function renderOutfits(){
 }
 function card(o){
   const src=safeUrl(o.url);
-  return `<div class="oc" data-o="${esc(o.id)}">${o.asset?`<img src="${blob(o.asset)}" alt="${esc(o.note||"Outfit")}" data-lb="${blob(o.asset)}" loading="lazy">`:`<a class="lnkph" href="${esc(src)}" target="_blank" rel="noopener">Mở ảnh outfit gốc ↗</a>`}
+  return `<div class="oc" data-o="${esc(o.id)}">${o.asset?`<img src="${blob(o.asset)}" alt="${esc(o.note||"Outfit")}" data-lb="${blob(o.asset)}" role="button" tabindex="0" loading="lazy">`:`<a class="lnkph" href="${esc(src)}" target="_blank" rel="noopener">Mở ảnh outfit gốc ↗</a>`}
   <div class="ob">${o.note?`<p>${esc(o.note)}</p>`:""}${o.asset&&src?`<a href="${esc(src)}" target="_blank" rel="noopener">Nguồn ↗</a>`:""}
   ${canEdit?`<div class="oa"><select data-mv="${esc(o.id)}" aria-label="Chuyển sang ngày">${[0,1,2,3,4,5,6].map(n=>`<option value="${n}" ${n===o.day?"selected":""}>${n?"Ngày "+n:"Kho ý tưởng"}</option>`).join("")}</select><button data-ed="${esc(o.id)}">Sửa</button><button data-del="${esc(o.id)}">Xoá</button></div>`:""}</div></div>`;
 }
@@ -535,12 +535,110 @@ function renderGuide(){
   $("tips").innerHTML=TIPS.map(t=>`<div class="tip"><b>${t[0]}</b><p>${t[1]}</p></div>`).join("");
 }
 
+/* ---------------- TRÌNH XEM ẢNH ---------------- */
+const LB={items:[],i:0,s:1,x:0,y:0,from:null};
+const lbCapText=it=>it.outfit?"Ảnh outfit":CR[it.cr]?`${CR[it.cr].t} · ${CR[it.cr].a} · ${CR[it.cr].l}${CR[it.cr].d?" · "+CR[it.cr].d:""} · Wikimedia Commons`:"Ảnh từ tài liệu tour Vietravel";
+function lbApply(){
+  const img=$("lbImg"),st=$("lbStage");
+  const mx=Math.max(0,(img.clientWidth*LB.s-st.clientWidth)/2),my=Math.max(0,(img.clientHeight*LB.s-st.clientHeight)/2);
+  LB.x=Math.min(mx,Math.max(-mx,LB.x));LB.y=Math.min(my,Math.max(-my,LB.y));
+  img.style.transform=`translate(${LB.x}px,${LB.y}px) scale(${LB.s})`;
+  st.classList.toggle("zoomed",LB.s>1);
+  $("lbZoom").textContent=Math.round(LB.s*100)+"%";
+}
+function lbZoomAt(ns,px,py){
+  ns=Math.min(6,Math.max(1,ns));
+  const st=$("lbStage"),r=st.getBoundingClientRect();
+  const dx=(px??r.left+r.width/2)-(r.left+r.width/2),dy=(py??r.top+r.height/2)-(r.top+r.height/2);
+  const k=ns/LB.s;LB.x=dx-(dx-LB.x)*k;LB.y=dy-(dy-LB.y)*k;LB.s=ns;
+  if(ns===1){LB.x=0;LB.y=0}
+  lbApply();
+}
+function lbShow(i){
+  const n=LB.items.length;if(!n)return;
+  LB.i=(i+n)%n;LB.s=1;LB.x=0;LB.y=0;
+  const it=LB.items[LB.i],img=$("lbImg");
+  img.classList.add("ld");img.onload=()=>{img.classList.remove("ld");lbApply()};
+  img.onerror=()=>{img.classList.remove("ld");$("lbCap").textContent="Không tải được ảnh. "+lbCapText(it)};
+  img.src=it.src;img.alt=it.alt;lbApply();
+  $("lbCap").textContent=lbCapText(it);
+  $("lbCount").textContent=n>1?`${LB.i+1} / ${n}`:"";
+  $("lbPrev").hidden=$("lbNext").hidden=n<2;
+  $("lbThumbs").hidden=n<2;
+  [...$("lbThumbs").children].forEach((b,j)=>{b.classList.toggle("on",j===LB.i);b.setAttribute("aria-pressed",String(j===LB.i));if(j===LB.i)b.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"})});
+  [1,-1].forEach(d=>{const o=LB.items[(LB.i+d+n)%n];if(o)new Image().src=o.src});
+}
+function openLb(el){
+  const grp=el.closest(".stop,.collage,.ostrip,.ogrid,.day,.vga")||el.parentElement;
+  const nodes=[...grp.querySelectorAll("[data-lb]")];if(!nodes.includes(el))nodes.unshift(el);
+  LB.items=nodes.map(n=>({src:n.dataset.lb,cr:n.dataset.cr,alt:n.getAttribute("alt")||n.querySelector("img")?.alt||"",outfit:!!n.closest(".ostrip,.ogrid")}));
+  const start=Math.max(0,nodes.indexOf(el));
+  LB.from=el;
+  $("lbThumbs").innerHTML=LB.items.map((it,j)=>`<button type="button" data-lbi="${j}" aria-label="Ảnh ${j+1}"><img src="${esc(it.src)}" alt="" loading="lazy" draggable="false"></button>`).join("");
+  $("lb").hidden=false;document.documentElement.classList.add("lbopen");
+  lbShow(start);$("lbClose").focus({preventScroll:true});
+}
+function closeLb(){
+  $("lb").hidden=true;document.documentElement.classList.remove("lbopen");$("lbImg").onload=$("lbImg").onerror=null;$("lbImg").removeAttribute("src");
+  LB.from?.focus?.({preventScroll:true});LB.from=null;
+}
+function lbKey(e){
+  const k=e.key;
+  if(k==="Tab"){
+    const buttons=[...$("lb").querySelectorAll("button")].filter(b=>b.getClientRects().length);
+    if(e.shiftKey&&document.activeElement===buttons[0]){buttons[buttons.length-1].focus();e.preventDefault()}
+    else if(!e.shiftKey&&document.activeElement===buttons[buttons.length-1]){buttons[0].focus();e.preventDefault()}
+    return;
+  }
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(k==="Escape"){closeLb();e.preventDefault()}
+  else if(k==="ArrowRight"){lbShow(LB.i+1);e.preventDefault()}
+  else if(k==="ArrowLeft"){lbShow(LB.i-1);e.preventDefault()}
+  else if(k==="Home"){lbShow(0);e.preventDefault()}
+  else if(k==="End"){lbShow(LB.items.length-1);e.preventDefault()}
+  else if(k==="+"||k==="="){lbZoomAt(LB.s*1.25);e.preventDefault()}
+  else if(k==="-"||k==="_"){lbZoomAt(LB.s/1.25);e.preventDefault()}
+  else if(k==="0"){lbZoomAt(1);e.preventDefault()}
+}
+{
+  const st=$("lbStage"),pts=new Map();let pan=null,pinch=0,moved=false,background=false;
+  $("lbClose").addEventListener("click",closeLb);
+  $("lbPrev").addEventListener("click",()=>lbShow(LB.i-1));
+  $("lbNext").addEventListener("click",()=>lbShow(LB.i+1));
+  $("lbIn").addEventListener("click",()=>lbZoomAt(LB.s*1.25));
+  $("lbOut").addEventListener("click",()=>lbZoomAt(LB.s/1.25));
+  $("lbZoom").addEventListener("click",()=>lbZoomAt(1));
+  $("lbThumbs").addEventListener("click",e=>{const b=e.target.closest("[data-lbi]");if(b)lbShow(+b.dataset.lbi)});
+  window.addEventListener("resize",()=>{if(!$("lb").hidden)lbApply()});
+  st.addEventListener("wheel",e=>{
+    e.preventDefault();
+    if(e.ctrlKey)lbZoomAt(LB.s*Math.exp(-e.deltaY*(e.deltaMode===0?.0025:.05)),e.clientX,e.clientY);
+    else if(LB.s>1){LB.x-=e.deltaX;LB.y-=e.deltaY;lbApply()}
+  },{passive:false});
+  st.addEventListener("dblclick",e=>{if(e.target.closest(".lbx-btn"))return;LB.s>1?lbZoomAt(1):lbZoomAt(2.5,e.clientX,e.clientY)});
+  st.addEventListener("pointerdown",e=>{
+    if(e.target.closest(".lbx-btn"))return;
+    st.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pts.size===1){moved=false;background=e.target===st}
+    if(pts.size===2){const [a,b]=[...pts.values()];pinch=Math.hypot(a.x-b.x,a.y-b.y);pan=null;st.classList.add("pinch")}
+    else if(LB.s>1){pan={x:e.clientX,y:e.clientY,ox:LB.x,oy:LB.y};st.classList.add("drag")}
+  });
+  st.addEventListener("pointermove",e=>{
+    if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pts.size===2&&pinch){const [a,b]=[...pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y);lbZoomAt(LB.s*d/pinch,(a.x+b.x)/2,(a.y+b.y)/2);pinch=d;moved=true}
+    else if(pan){const dx=e.clientX-pan.x,dy=e.clientY-pan.y;if(Math.abs(dx)+Math.abs(dy)>3)moved=true;LB.x=pan.ox+dx;LB.y=pan.oy+dy;lbApply()}
+  });
+  const up=e=>{
+    pts.delete(e.pointerId);pinch=0;pan=null;st.classList.remove("drag");if(pts.size<2)st.classList.remove("pinch");
+    if(e.type==="pointerup"&&!pts.size&&!moved&&background&&LB.s===1)closeLb();
+  };
+  st.addEventListener("pointerup",up);st.addEventListener("pointercancel",up);
+}
+
 /* ---------------- SỰ KIỆN CHUNG ---------------- */
 document.addEventListener("click",async e=>{
   const t=e.target;
   if(t.closest("[data-wx-retry]")){weather.retry(weatherDates());return}
-  const lb=t.closest("[data-lb]");if(lb&&!t.closest("a")){$("lbImg").src=lb.dataset.lb;const c=CR[lb.dataset.cr];$("lbCap").textContent=c?`${c.t} · ${c.a} · ${c.l} · Wikimedia Commons`:"Ảnh từ tài liệu tour Vietravel";$("lb").hidden=false;return}
-  if(t.closest("#lb")){$("lb").hidden=true;return}
+  const lb=t.closest("[data-lb]");if(lb&&!t.closest("a")){openLb(lb);return}
   const go=t.closest("[data-go]");if(go){$("day-"+go.dataset.go).scrollIntoView({behavior:"smooth"});return}
   const v=t.closest("[data-v]");if(v&&canEdit){const id=v.dataset.v,cur=S.notes[id]||{};await saveNote(id,{visited:!cur.visited});return}
   const ao=t.closest("[data-addo]");if(ao){openModal(Number(ao.dataset.addo));return}
@@ -577,7 +675,9 @@ document.addEventListener("input",e=>{
   document.querySelectorAll(`textarea[data-stop="${id}"]`).forEach(o=>{if(o!==t)o.value=t.value});
   clearTimeout(nT[id]);nT[id]=setTimeout(()=>saveNote(id,{text:t.value}),900);
 });
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("lb").hidden)$("lb").hidden=true;else if(!$("oModal").hidden)closeModal()}
+document.addEventListener("keydown",e=>{if(!$("lb").hidden){lbKey(e);return}
+  const lb=e.target.closest?.("[data-lb]");if(lb&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openLb(lb);return}
+  if(e.key==="Escape"){if(!$("oModal").hidden)closeModal()}
   if((e.key==="Enter"||e.key===" ")&&e.target.closest?.("g[data-p]")){e.preventDefault();selectStop(e.target.closest("g[data-p]").dataset.p)}});
 
 /* ghi dữ liệu: một lần ghi mỗi tài liệu */
