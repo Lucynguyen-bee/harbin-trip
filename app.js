@@ -16,9 +16,9 @@ const DAYS=[
  {id:"d2-sang",g:["wm-food-bf-01","wm-food-bf-02"],t:"07:00",n:"Ăn sáng, trả phòng",d:"Chuẩn bị đồ trượt tuyết trong balo đi ngày."},
  {id:"d2-di",g:["wm-yabuli-12"],t:"08:00",n:"Khởi hành đi Yabuli",d:"Đường cao tốc xuyên rừng tuyết, khoảng 3–3,5 tiếng."},
  {id:"d2-yab",t:"12:00",n:"Khu nghỉ dưỡng trượt tuyết quốc tế Yabuli",d:"Ăn trưa tại nhà hàng khu thắng cảnh, sau đó tham quan, chụp ảnh.",g:["wm-yabuli-00","wm-yabuli-05","wm-yabuli-11"],ll:[44.77,128.47],m:"r",f:"Yabuli từng tổ chức Đại hội Thể thao Mùa đông châu Á 1996, Universiade Mùa đông 2009, và các môn trượt tuyết núi cao của Á vận hội Mùa đông Cáp Nhĩ Tân 2025."},
- {id:"d2-ski",g:["wm-yabuli-05"],t:"~13:30",n:"2 tiếng trượt tuyết",d:"Đã gồm giày, ván và gậy trượt. Người mới nên nhờ hướng dẫn tại chỗ và chọn dốc cho người mới tập.",inc:"Đã gồm trong tour"},
- {id:"d2-ngua",img:"xe-ngua",t:"~16:00",n:"Xe trượt tuyết ngựa kéo",d:"Phương tiện đặc trưng của vùng Đông Bắc từ khoảng 200 năm trước.",opt:"Tự túc 200 ¥"},
- {id:"d2-toi",t:"~18:00",n:"Ăn tối, nghỉ đêm tại Yabuli",d:"Ngủ ngay trong khu trượt tuyết lớn nhất vùng Cáp Nhĩ Tân."}]},
+ {id:"d2-ski",g:["wm-yabuli-07", "wm-yabuli-06"],t:"~13:30",n:"2 tiếng trượt tuyết",d:"Đã gồm giày, ván và gậy trượt. Người mới nên nhờ hướng dẫn tại chỗ và chọn dốc cho người mới tập.",inc:"Đã gồm trong tour"},
+ {id:"d2-ngua",g: ["xe-ngua", "xe-ngua-1"],t:"~16:00",n:"Xe trượt tuyết ngựa kéo",d:"Phương tiện đặc trưng của vùng Đông Bắc từ khoảng 200 năm trước.",opt:"Tự túc 200 ¥"},
+ {id:"d2-toi", img: "yabuli-cloud-pine-resort", t:"~18:00",n:"Ăn tối, nghỉ đêm tại Yabuli",d:"Ngủ ngay trong khu trượt tuyết lớn nhất vùng Cáp Nhĩ Tân."}]},
 {n:3,title:"Làng Tuyết cổ tích",img:"wm-langtuyet-13",route:"Yabuli → Ga Yaxue → Làng Tuyết",dist:"90 km · 2,5–3 tiếng",veh:"Ô tô",meals:"Sáng, trưa, tối",stay:"Homestay Làng Tuyết (Xuexiang Linjia Meiyuan, Love Dogxiongling Inn hoặc tương đương)",wx:{hi:-15,lo:-28,where:"Làng Tuyết"},
  outfit:"Ngày lạnh nhất chuyến. Buổi tối làng lên đèn: áo phao màu nổi (đỏ, vàng, trắng kem) lên hình rất đẹp giữa tuyết trắng và đèn lồng đỏ. Thêm miếng dán giữ nhiệt ở lưng và bàn chân.",
  stops:[
