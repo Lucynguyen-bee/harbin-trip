@@ -71,30 +71,29 @@ Hai browser context độc lập kiểm tra đồng bộ, ảnh, ngày khởi h�
 - [Songhua River Railway Bridge 1](https://commons.wikimedia.org/wiki/File:Songhua_River_Railway_Bridge_1.jpg) · EditQ · CC BY-SA 4.0
 - [滨洲线松花江铁路桥 20120704](https://commons.wikimedia.org/wiki/File:%E6%BB%A8%E6%B4%B2%E7%BA%BF%E6%9D%BE%E8%8A%B1%E6%B1%9F%E9%93%81%E8%B7%AF%E6%A1%A5_20120704.jpg) · xue siyang (df45086) · CC BY-SA 3.0
 - [Frozen Songhua River](https://commons.wikimedia.org/wiki/File:Frozen_Songhua_River.jpg) · ChiralJon · CC BY 2.0
-- [Hai Bà Trưng Street](https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_Street.jpg) · Christophe95 · CC BY-SA 4.0
-- [Noi Bai Airport](https://commons.wikimedia.org/wiki/File:Noi_Bai_Airport.jpg) · Shyamal · CC BY-SA 4.0
-- [Domestic terminal of Noi Bai in 2015 01](https://commons.wikimedia.org/wiki/File:Domestic_terminal_of_Noi_Bai_in_2015_01.jpg) · Vuong Tri Binh · CC BY-SA 4.0
-- [Harbin Taiping International Airport 6-May-2019](https://commons.wikimedia.org/wiki/File:Harbin_Taiping_International_Airport_6-May-2019.jpg) · 皓月旗 · CC BY-SA 4.0
-- [Harbin Airport hall](https://commons.wikimedia.org/wiki/File:Harbin_Airport_hall.jpg) · Zhantongz · CC BY-SA 3.0
-- [Chengdu Shuangliu International Airport Terminal 2 Waiting hall 20161123](https://commons.wikimedia.org/wiki/File:Chengdu_Shuangliu_International_Airport_Terminal_2_Waiting_hall_20161123.jpg) · Tyg728 · CC BY-SA 4.0
-- [Guobaorou a0](https://commons.wikimedia.org/wiki/File:Guobaorou_a0.jpg) · CYAN · CC BY-SA 4.0
-- [清真锅包肉](https://commons.wikimedia.org/wiki/File:%E6%B8%85%E7%9C%9F%E9%94%85%E5%8C%85%E8%82%89.jpg) · UjuiUjuMandan · CC BY-SA 4.0
-- [Desdejuni xinès](https://commons.wikimedia.org/wiki/File:Desdejuni_xin%C3%A8s.jpg) · Francesc Fort · CC BY-SA 4.0
-- [Chinese breakfast 2009](https://commons.wikimedia.org/wiki/File:Chinese_breakfast_2009.JPG) · Gerbil · CC BY-SA 3.0
-- [Doufunao at Xixinlitun Breakfast (20220324073656)](https://commons.wikimedia.org/wiki/File:Doufunao_at_Xixinlitun_Breakfast_(20220324073656).jpg) · N509FZ · CC BY-SA 4.0
-- [Chengdu Hot Pot Yuanyangguo style 2019](https://commons.wikimedia.org/wiki/File:Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg) · Breaknet2025 · CC BY 4.0
-- [Hot pot dinner in Chengdu, China (2019)](https://commons.wikimedia.org/wiki/File:Hot_pot_dinner_in_Chengdu,_China_(2019).jpg) · Kristoffer Trolle · CC BY 4.0
-- [Self-service grilled beef short ribs](https://commons.wikimedia.org/wiki/File:Self-service_grilled_beef_short_ribs.jpg) · Suginami · CC0
-- [Zibo-style pork belly barbecue in Qingdao (20230428175506)](https://commons.wikimedia.org/wiki/File:Zibo-style_pork_belly_barbecue_in_Qingdao_(20230428175506).jpg) · N509FZ · CC BY-SA 4.0
-- [亚布力风光 - panoramio - 江上清风1961 (12)](https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E5%B8%83%E5%8A%9B%E9%A3%8E%E5%85%89_-_panoramio_-_%E6%B1%9F%E4%B8%8A%E6%B8%85%E9%A3%8E1961_(12).jpg) · 江上清风1961 · CC BY 3.0
-- [Sun Mountain Yabuli](https://commons.wikimedia.org/wiki/File:Sun_Mountain_Yabuli.jpg) · Ski China · CC BY 2.0
-- [Morning in China Snow Town](https://commons.wikimedia.org/wiki/File:Morning_in_China_Snow_Town.jpg) · Chen Wu · CC BY 2.0
-- [Xuexiang 1](https://commons.wikimedia.org/wiki/File:Xuexiang_1.jpg) · EditQ · CC0
-- [雪乡风光 - panoramio - 江上清风1961 (10)](https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E4%B9%A1%E9%A3%8E%E5%85%89_-_panoramio_-_%E6%B1%9F%E4%B8%8A%E6%B8%85%E9%A3%8E1961_(10).jpg) · 江上清风1961 · CC BY 3.0
-- [Hai Bà Trưng Street, Hanoi 01](https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_Street,_Hanoi_01.jpg) · Ltn12345 · CC BY-SA 4.0
-- [Harbin Taiping International Airport exterior view](https://commons.wikimedia.org/wiki/File:Harbin_Taiping_International_Airport_exterior_view.jpg) · Jason Zhang · CC BY-SA 3.0
-- [Chengdu Shuangliu Intl Airport Terminal 2 Exterior](https://commons.wikimedia.org/wiki/File:Chengdu_Shuangliu_Intl_Airport_Terminal_2_Exterior.jpg) · Airportsimages · CC BY-SA 4.0
-- [亚布力风光-马拉雪橇 - panoramio](https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E5%B8%83%E5%8A%9B%E9%A3%8E%E5%85%89-%E9%A9%AC%E6%8B%89%E9%9B%AA%E6%A9%87_-_panoramio.jpg) · 江上清风1961 · CC BY 3.0
-- [Beijing traditional breakfast Chaogan Youbing](https://commons.wikimedia.org/wiki/File:Beijing_traditional_breakfast_Chaogan_Youbing.jpg) · Lixshnew · CC BY-SA 4.0
-- [Breakfast selections at a restaurant near Wanshousi, Beijing (20230313082120)](https://commons.wikimedia.org/wiki/File:Breakfast_selections_at_a_restaurant_near_Wanshousi,_Beijing_(20230313082120).jpg) · N509FZ · CC BY-SA 4.0
-- [3U8861 CTU to TSN Economy Class Breakfast 20241008075223](https://commons.wikimedia.org/wiki/File:3U8861_CTU_to_TSN_Economy_Class_Breakfast_20241008075223.jpg) · TurnOnTheNight · CC BY-SA 4.0
+- [Hai Bà Trưng Street, Hanoi 01](https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_Street,_Hanoi_01.jpg) · Ltn12345 · CC BY-SA 4.0 · 2022-06-05
+- [Hai Bà Trưng Street, Hanoi 03](https://commons.wikimedia.org/wiki/File:Hai_B%C3%A0_Tr%C6%B0ng_Street,_Hanoi_03.jpg) · Ltn12345 · CC BY-SA 4.0 · 2022-06-05
+- [Noi Bai 1](https://commons.wikimedia.org/wiki/File:Noi_Bai_1.jpg) · Shyamal · CC BY-SA 4.0 · 2022-08-08
+- [Domestic Terminal of Noi Bai International Airport 20231213](https://commons.wikimedia.org/wiki/File:Domestic_Terminal_of_Noi_Bai_International_Airport_20231213.jpg) · InterEdit88 · CC0 · 2023-12-13
+- [Harbin Taiping Airport Terminal 1 (53704792224)](https://commons.wikimedia.org/wiki/File:Harbin_Taiping_Airport_Terminal_1_(53704792224).jpg) · Jeremy Thompson · CC BY 2.0 · 2024-05-06
+- [哈尔滨太平机场T2航站楼出口处](https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%B0%94%E6%BB%A8%E5%A4%AA%E5%B9%B3%E6%9C%BA%E5%9C%BAT2%E8%88%AA%E7%AB%99%E6%A5%BC%E5%87%BA%E5%8F%A3%E5%A4%84.jpg) · Liuxingy · CC BY-SA 4.0 · 2026-08-07
+- [哈尔滨太平机场T2航站楼行李提取处](https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%B0%94%E6%BB%A8%E5%A4%AA%E5%B9%B3%E6%9C%BA%E5%9C%BAT2%E8%88%AA%E7%AB%99%E6%A5%BC%E8%A1%8C%E6%9D%8E%E6%8F%90%E5%8F%96%E5%A4%84.jpg) · Liuxingy · CC BY-SA 4.0 · 2026-08-07
+- [202309 Baggage Claim Area of CTU T2](https://commons.wikimedia.org/wiki/File:202309_Baggage_Claim_Area_of_CTU_T2.jpg) · MNXANL · CC BY-SA 4.0 · 2023-09-03
+- [Chengdu Shuangliu Intl Airport Terminal 2 Exterior](https://commons.wikimedia.org/wiki/File:Chengdu_Shuangliu_Intl_Airport_Terminal_2_Exterior.jpg) · Airportsimages · CC BY-SA 4.0 · 2023-12-15
+- [Guobaorou at Zhenbutong, Changchun (20220826174428)](https://commons.wikimedia.org/wiki/File:Guobaorou_at_Zhenbutong,_Changchun_(20220826174428).jpg) · N509FZ · CC BY-SA 4.0 · 2022-08-26
+- [清真锅包肉](https://commons.wikimedia.org/wiki/File:%E6%B8%85%E7%9C%9F%E9%94%85%E5%8C%85%E8%82%89.jpg) · UjuiUjuMandan · CC BY-SA 4.0 · 2022-04-03
+- [Liaoning-style Guobaorou at Handsome Cooking Guys, Hopson One (20230306162321)](https://commons.wikimedia.org/wiki/File:Liaoning-style_Guobaorou_at_Handsome_Cooking_Guys,_Hopson_One_(20230306162321).jpg) · N509FZ · CC BY-SA 4.0 · 2023-03-06
+- [Chinese refreshments in 20230612](https://commons.wikimedia.org/wiki/File:Chinese_refreshments_in_20230612.jpg) · Franklin Rainier · Public domain · 2023-06-12
+- [Doufunao at a restaurant near Wanshousi, Beijing (20230313082412)](https://commons.wikimedia.org/wiki/File:Doufunao_at_a_restaurant_near_Wanshousi,_Beijing_(20230313082412).jpg) · N509FZ · CC BY-SA 4.0 · 2023-03-13
+- [Doufunao at Xixinlitun Breakfast (20220324073656)](https://commons.wikimedia.org/wiki/File:Doufunao_at_Xixinlitun_Breakfast_(20220324073656).jpg) · N509FZ · CC BY-SA 4.0 · 2022-03-24
+- [Breakfast selections at a restaurant near Wanshousi, Beijing (20230313082120)](https://commons.wikimedia.org/wiki/File:Breakfast_selections_at_a_restaurant_near_Wanshousi,_Beijing_(20230313082120).jpg) · N509FZ · CC BY-SA 4.0 · 2023-03-13
+- [3U8861 CTU to TSN Economy Class Breakfast 20241008075223](https://commons.wikimedia.org/wiki/File:3U8861_CTU_to_TSN_Economy_Class_Breakfast_20241008075223.jpg) · TurnOnTheNight · CC BY-SA 4.0 · 2024-10-08
+- [Hot pot dinner](https://commons.wikimedia.org/wiki/File:Hot_pot_dinner.jpg) · 3steph14 · CC BY-SA 4.0 · 2022-04-23
+- [Self-service grilled beef short ribs](https://commons.wikimedia.org/wiki/File:Self-service_grilled_beef_short_ribs.jpg) · Suginami · CC0 · 2025-05-18
+- [Zibo-style pork belly barbecue in Qingdao (20230428175506)](https://commons.wikimedia.org/wiki/File:Zibo-style_pork_belly_barbecue_in_Qingdao_(20230428175506).jpg) · N509FZ · CC BY-SA 4.0 · 2023-04-28
+- [绥满高速南侧亚布力服务区](https://commons.wikimedia.org/wiki/File:%E7%BB%A5%E6%BB%A1%E9%AB%98%E9%80%9F%E5%8D%97%E4%BE%A7%E4%BA%9A%E5%B8%83%E5%8A%9B%E6%9C%8D%E5%8A%A1%E5%8C%BA.jpg) · HCCB3947 · CC BY 4.0 · 2025-02-06
+- [Xuexiang 3](https://commons.wikimedia.org/wiki/File:Xuexiang_3.jpg) · EditQ · CC0 · 2023-12-24
+- [Xuexiang 1](https://commons.wikimedia.org/wiki/File:Xuexiang_1.jpg) · EditQ · CC0 · 2023-12-24
+- [Xuexiang 14](https://commons.wikimedia.org/wiki/File:Xuexiang_14.jpg) · EditQ · CC0 · 2023-12-24
+- [Xuexiang 2](https://commons.wikimedia.org/wiki/File:Xuexiang_2.jpg) · EditQ · CC0 · 2023-12-24
+- [Xuexiang 4](https://commons.wikimedia.org/wiki/File:Xuexiang_4.jpg) · EditQ · CC0 · 2023-12-24
