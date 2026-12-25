@@ -47,6 +47,9 @@ Hai browser context độc lập kiểm tra đồng bộ, ảnh, ngày khởi h�
 - Bản đồ: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, hiển thị bằng [Leaflet](https://leafletjs.com).
 - Ảnh `img/wm-*.jpg` từ Wikimedia Commons, đã thu nhỏ, dùng theo giấy phép ghi dưới đây:
 
+- [Snow Valley, Heilongjiang 3](https://commons.wikimedia.org/wiki/File:Snow_Valley,_Heilongjiang_3.jpg) · EditQ · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · 2023-12-24 · ảnh tham khảo, không phải Ga Yaxue.
+- [China Xinjiang Urumqi County - panoramio (20)](https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%8E%BF_China_Xinjiang_Urumqi_County,_China_Xinjiang_-_panoramio_(20).jpg) · 罗布泊 · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · 2011-02-19 · ảnh trượt phao tham khảo ở Tân Cương, không phải Ga Yaxue.
+- [Guided snowmobile group on the West Entrance Road](https://commons.wikimedia.org/wiki/File:Guided_snowmobile_group_on_the_West_Entrance_Road_(33414051690).jpg) · Neal Herbert / National Park Service · Public domain (Mỹ) · 2017-01-29 · ảnh tham khảo ở Yellowstone, không phải Đại Đồ Đỉnh Tử.
 - [201907 Saint Sophia Cathedral, Harbin under renovation](https://commons.wikimedia.org/wiki/File:201907_Saint_Sophia_Cathedral,_Harbin_under_renovation.jpg) · Jonashtand · CC BY-SA 4.0
 - [Saint Sophia Cathedral, Harbin 6](https://commons.wikimedia.org/wiki/File:Saint_Sophia_Cathedral,_Harbin_6.jpg) · 闫恩铭 / Enming Yan · CC BY-SA 4.0
 - [Harbin Saint Sophia Cathedral 2017 summer](https://commons.wikimedia.org/wiki/File:Harbin_Saint_Sophia_Cathedral_2017_summer.jpg) · Amarespeco · CC BY-SA 4.0

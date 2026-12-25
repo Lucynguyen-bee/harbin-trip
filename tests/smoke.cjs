@@ -83,11 +83,16 @@ const { chromium } = require('playwright');
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     assert.equal(await snow.isVisible(), true);
     await page.waitForFunction(() => document.querySelector('#sync').textContent.includes('✓'));
-    for (const id of ['d3-hl', 'd3-datu']) {
-      const stop = page.locator(`.stop[data-stop="${id}"]`);
-      assert.equal(await stop.locator('[data-lb]').count(), 0);
-      assert.match(await stop.locator('.cr').textContent(), /Chưa có ảnh xác minh/);
-    }
+    const corridor = page.locator('.stop[data-stop="d3-hl"]');
+    const snowmobile = page.locator('.stop[data-stop="d3-datu"]');
+    assert.equal(await corridor.locator('.gal img').count(), 2);
+    assert.equal(await snowmobile.locator('.gal img').count(), 1);
+    assert.match(await corridor.locator('figcaption').first().textContent(), /không phải Ga Yaxue/);
+    assert.match(await corridor.locator('figcaption').last().textContent(), /Tân Cương; không phải Ga Yaxue/);
+    assert.match(await snowmobile.locator('figcaption').textContent(), /Yellowstone, Mỹ; không phải Đại Đồ Đỉnh Tử/);
+    await snowmobile.locator('.gal img').click();
+    assert.match(await page.locator('#lbCap').textContent(), /Yellowstone, Mỹ; không phải Đại Đồ Đỉnh Tử/);
+    await page.keyboard.press('Escape');
     assert.equal(await page.locator('#importLocal').count(), 0);
     assert.equal(await page.evaluate(() => 'importLocal' in window.tripStorage), false);
     await page.evaluate(async () => {
