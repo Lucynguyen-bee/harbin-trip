@@ -636,7 +636,6 @@ setInterval(()=>{weather.ensure(weatherDates());patchWeather()},30*60*1000);
     if(sn.exists){const d=sn.data();if(d.rate&&d.rate!==S.rate){S.rate=d.rate;refreshDates()}}
     if(firstS&&!sn.metadata.fromCache){firstS=false;done()}},onError);
 })();
-}
 
 /* ---------------- NGÀY ĐANG XEM ---------------- */
 let focusDay=-1,focusTick=0;
@@ -658,3 +657,4 @@ addEventListener("scroll",queueFocusDay,{passive:true});
 addEventListener("resize",queueFocusDay);
 addEventListener("hashchange",()=>{focusDay=-1;queueFocusDay()});
 setTimeout(()=>{focusDay=-1;updateFocusDay()},400);
+}
