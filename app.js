@@ -227,9 +227,9 @@ function noteBlock(s,ctx){
 function stopGallery(s){
   if(!s.g)return"";
   return `<div class="gal">${s.g.map(k=>{
-    const c=CR[k],alt=c.ref||s.n;
+    const c=CR[k],alt=c?.ref||s.n;
     const img=`<img src="img/${k}.jpg" alt="${esc(alt)}" data-lb="img/${k}.jpg" role="button" tabindex="0" data-cr="${k}" loading="lazy">`;
-    return c.ref?`<figure>${img}<figcaption>${esc(c.ref)}</figcaption></figure>`:img;
+    return c?.ref?`<figure>${img}<figcaption>${esc(c.ref)}</figcaption></figure>`:img;
   }).join("")}</div>`;
 }
 function renderDays(){
@@ -553,7 +553,7 @@ function renderGuide(){
 const LB={items:[],i:0,s:1,x:0,y:0,from:null};
 function lbCaption(it,failed=false){
   const c=CR[it.cr];
-  if(!c)return `${failed?"Không tải được ảnh. ":""}${it.outfit?"Ảnh outfit":"Ảnh từ tài liệu tour Vietravel"}`;
+  if(!c)return `${failed?"Không tải được ảnh. ":""}${it.outfit?"Ảnh outfit":it.cr?"Chưa có thông tin nguồn ảnh":"Ảnh từ tài liệu tour Vietravel"}`;
   const cc=c.l.match(/^CC (BY(?:-SA)?) (\d\.\d)$/);
   const license=c.license||(cc?`https://creativecommons.org/licenses/${cc[1].toLowerCase()}/${cc[2]}/`:c.l==="CC0"?"https://creativecommons.org/publicdomain/zero/1.0/":"");
   return `${failed?"Không tải được ảnh. ":""}${c.ref?esc(c.ref)+" · ":""}<a href="${esc(c.p)}" target="_blank" rel="noopener">${esc(c.t)}</a> · ${esc(c.a)} · ${license?`<a href="${esc(license)}" target="_blank" rel="noopener">${esc(c.l)}</a>`:esc(c.l)}${c.d?" · "+esc(c.d):""} · Wikimedia Commons · đã thu nhỏ`;
